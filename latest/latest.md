@@ -1,9 +1,11 @@
 ![Floridian Dynasty Football Association LLC logo](https://github.com/user-attachments/assets/d9830c50-3fc5-4241-9d2d-5e0029eb343d)
 
-# Floridian Dynasty Football Association LLC — Week 12 — December 01, 2026 Newsletter
+# Floridian Dynasty Football Association LLC — Week 12 — December 02, 2026 Newsletter
 _2026 Season_
 
 ## Commissioner's Notes
+
+_Nothing new was submitted this week — this note carries over from Tuesday, December 1._
 
 Rivalry week…. Had a lil action but not much 
 It looks like Drew has locked down the #1 pick. Congratulations.
@@ -12,49 +14,37 @@ Hope everyone had a nice Thanksgiving!
 
 ## 🏆 Week 12 Awards
 
-🥇 THE "MATHEMATICALLY UNSTOPPABLE" AWARD
+🏆 THE "KICKING YOU WHILE YOU'RE DOWN" AWARD
 Winner: A FOOTBALL TEAM
-185.44 points, a 51.32-point beatdown of Tpotts42, and an 11-1 record. You're not playing fantasy football anymore, you're running a farm team and everyone else is just here to make the standings look less embarrassing for the commissioner.
+185.44 points, a 51.32-point beatdown of Tpotts42, and a casual 11-1 record. You've got Rhamondre Stevenson going nuclear for 42, Jonathan Taylor adding 32.9, and D'Andre Swift chipping in 29.2 like it's nothing. At this point you're not playing fantasy football, you're running a clinic nobody asked for.
 
-🍆 THE "BIGGEST DRAFT BONER MADE FLESH" AWARD
-Winner: Balls
-Jahmyr Gibbs went off for 48.20 points, the single best individual performance of the week, and you still only scraped together 163.52 total and lost nothing because you weren't even playing this week's featured matchups. Must be nice sitting on a +1.9 luck score when your best player is basically printing money.
-
-💔 THE "GOT SMOTHERED IN HIS SLEEP" AWARD
-Winner: Tpotts42
-Chuba Hubbard dropped 44.00 points on your roster and you still lost by 51.32. That's not a loss, that's a hate crime. Somewhere out there your opponent is laughing so hard they pulled a hamstring.
-
-🩸 THE "DEATH BY A THOUSAND CUTS, ALSO ONE BIG CUT" AWARD
-Winner: KC
-DeVonta Smith balled out for 43.00 points, your QB Tyler Shough contributed basically a participation trophy's worth of 14.22, and you still fell 24.32 short. Your -2.6 luck index suggests the fantasy gods just don't like your face.
-
-🎯 THE "CLOSEST THING TO A COMPETITIVE GAME" AWARD
+💀 THE "MATHEMATICALLY UNLUCKY, EMOTIONALLY DESTROYED" AWARD
 Winner: 12 DAY WAR VET
-Your 166.54-142.22 win over KC was the "nail-biter" of the week, if you squint, in a week where the other game was a 51-point massacre. Javonte Williams and Bucky Irving carried you to a 7-5 record, but your -16.0 luck index is the worst in the league, so enjoy the win while it lasts, champ.
+A -16.0 luck index is the kind of number that makes a man question every decision that led him to this league. You won this week 166.54 to 142.22 on the back of Javonte Williams going off for 33.3, and your record is still only 7-5. The fantasy gods aren't just ignoring your prayers, they're actively laughing at them.
 
-🧟 THE "WALKING DEAD BUT STILL BREATHING" AWARD
-Winner: Simply Touchdowns
-126.70 points, no mentioned matchup, and a +9.6 luck score propping up a 9-3 record that your actual scoring doesn't seem to deserve. Chris Rodriguez Jr. led you with a thunderous 21.80. Riveting stuff.
+🎯 THE "SHOW UP TO THE WRONG GAME" AWARD
+Winner: Tpotts42
+Chuba Hubbard drops 44 points on your roster and you STILL lose by 51.32. That's not a loss, that's a hostage situation. Jared Goff's 16.82 sure as hell didn't help, and neither did anything else you rolled out there.
 
-🃏 THE "SUSPICIOUSLY QUIET WEEK" AWARD
-Winner: Roger Goodell
-10-2, 1849.90 points for on the season, and this week you managed a sleepy 139.94 with Joe Burrow contributing a whopping 19.14. Your -3.8 luck index says even the universe thinks you're coasting on house money.
-
-👻 THE "GHOSTED MID-SEASON" AWARD
-Winner: Talking Tua Teenager
-132.56 points, Rome Odunze doing the heavy lifting at 26.70, and a -5.1 luck index. You're 8-4 and nobody in this league has mentioned your name all week until right now, and honestly that tells you everything.
-
-🔄 THE "TRANSACTION THAT ACCOMPLISHED NOTHING" AWARD
+📉 THE "PUT UP GOOD NUMBERS, STILL GOT CLOWNED" AWARD
 Winner: KC
-You added Tai Felton. Then you dropped Tai Felton. Same week. Did he say something to you? Did he not text back? We need answers.
+DeVonta Smith goes absolutely ballistic for 43 points, the single best receiving performance of the whole week, and you still dropped the game 166.54 to 142.22. Ollie Gordon's 18.3 and Tyler Shough's 14.22 were doing their best impression of "too little, too late."
 
-🗑️ THE "PANIC BUTTON" AWARD
-Winner: A FOOTBALL TEAM
-11-1, historically dominant, 185.44 points this week alone, and you still felt the need to drop James Conner for nothing. Championship teams don't make moves like that. Championship teams that are bored and bullying the league do.
+🧮 THE "SPREADSHEET SAYS YOU'RE A FRAUD" AWARD
+Winner: Roger Goodell
+10-2, nearly 1,850 points for on the season, and your luck index is STILL negative at -3.8. Your all-play record of 136-20 says you should be the undisputed kingpin of this league and yet here you are sharing the stage. Joe Burrow putting up a modest 19.14 as your third-best starter says your ceiling is terrifyingly high and you're still not using all of it.
 
-🧹 THE "ADDITION BY SUBTRACTION" AWARD
+🍀 THE "DON'T LOOK TOO CLOSE AT THE RECEIPTS" AWARD
+Winner: Simply Touchdowns
+9-3 with a tidy +9.6 luck index, riding Chris Rodriguez Jr.'s 21.8 and Amon-Ra's 21.6 to a quietly solid 126.70 points. Nothing flashy, nothing earth-shattering, just a team backing into the postseason while nobody's watching. Keep your head down and hope nobody does the math.
+
+🧊 THE "COLD AS ICE, ROSTER WISE" AWARD
+Winner: Talking Tua Teenager
+8-4 overall but a brutal -5.1 luck score, and your top performer this week was Rome Odunze's pedestrian 26.7. Bryce Young chipping in 20.16 isn't exactly inspiring confidence heading into the stretch run. You're the definition of surviving, not thriving.
+
+🎲 THE "RUNNING GOOD AND KNOWS IT" AWARD
 Winner: Balls
-Dropped Jacoby Brissett, added Tez Johnson, got 48.20 from Jahmyr Gibbs anyway. The move didn't matter, the Gibbs game carried you, but hey, at least you did something while the best player in the league was on your bench of decisions.
+Jahmyr Gibbs went nuclear for 48.2 points, the single highest individual score of the week, and your team cruised to 163.52 total. A near-flat luck index of +1.9 means this wasn't some fluke, you just have the best RB room in the building between Gibbs, Bijan's 26.3, and Emmett Johnson's 19.6. Nobody feels bad for you and that's exactly the point.
 
 ## Matchup Recap
 
@@ -88,7 +78,7 @@ Dropped Jacoby Brissett, added Tez Johnson, got 48.20 from Jahmyr Gibbs anyway. 
 
 _Both teams top 7 in the league; picked for being the closest projected matchups, highest combined projection as the tiebreaker._
 
-- **Roger Goodell** (proj 132.6) vs **Tpotts42** (proj 119.8) — combined 252.4, projected margin 12.9
+- **Roger Goodell** (proj 135.9) vs **Tpotts42** (proj 125.6) — combined 261.5, projected margin 10.3
 
 ## Closest Games
 
@@ -155,14 +145,14 @@ _10,000 simulations of the last 2 regular-season weeks and the 8-team playoff, b
 
 | Team | Record | Playoffs | Title | vs. Last Week |
 |---|---|---|---|---|
-| **Balls** | 10-2 | 100% | 29% | ▲ 1% |
-| **Roger Goodell** | 10-2 | 100% | 28% | ▼ 11% |
-| **12 DAY WAR VET** | 7-5 | 100% | 14% | — |
-| **Tpotts42** | 8-4 | 100% | 8% | ▲ 2% |
-| **A FOOTBALL TEAM** | 11-1 | 100% | 8% | ▲ 5% |
+| **Balls** | 10-2 | 100% | 37% | ▲ 9% |
+| **Roger Goodell** | 10-2 | 100% | 25% | ▼ 13% |
+| **12 DAY WAR VET** | 7-5 | 100% | 12% | ▼ 2% |
+| **Tpotts42** | 8-4 | 100% | 8% | ▲ 1% |
+| **A FOOTBALL TEAM** | 11-1 | 100% | 7% | ▲ 4% |
 | **Simply Touchdowns** | 9-3 | 100% | 6% | ▲ 2% |
-| **Talking Tua Teenager** | 8-4 | 100% | 5% | — |
-| **KC** | 7-5 | 100% | 2% | ▲ 1% |
+| **Talking Tua Teenager** | 8-4 | 100% | 4% | ▼ 1% |
+| **KC** | 7-5 | 100% | 1% | — |
 | **Boynton Beach Blue Balls** | 3-9 | 0% | 0% | — |
 | **The Aubrey Express ** | 2-10 | 0% | 0% | — |
 | **BlowPaterno** | 2-10 | 0% | 0% | — |
@@ -170,7 +160,7 @@ _10,000 simulations of the last 2 regular-season weeks and the 8-team playoff, b
 | **CeDeez big ones** | 3-9 | 0% | 0% | — |
 | **andrewburkhardt1** | 1-11 | 0% | 0% | — |
 
-**Biggest mover: Roger Goodell, title odds down 11% since last week.**
+**Biggest mover: Roger Goodell, title odds down 13% since last week.**
 
 ## Luck Index
 
@@ -228,42 +218,7 @@ _Ranks managers by total estimated trade value won across every trade since the 
 
 ## Waiver Wire / Free Agency This Week
 
-**Wednesday, November 25:**
-- **The Aubrey Express ** (Free Agent Move): added —; dropped Reggie Virgil (WR - ARI)
-- **The Aubrey Express ** (Waiver Claim): added Harrison Wallace III (WR - ARI); dropped —
-- **12 DAY WAR VET** (Waiver Claim): added Anthony Gould (WR - IND); dropped Deion Burks (WR - IND)
-- **Balls** (Waiver Claim ($1 FAAB)): added Tez Johnson (WR - TB); dropped Jacoby Brissett (QB - BAL)
-- **KC** (Free Agent Move): added Tai Felton (WR - MIN); dropped —
-- **BlowPaterno** (Free Agent Move): added —; dropped Daniel Jones (QB - ATL)
-- **BlowPaterno** (Free Agent Move): added Mason Rudolph (QB - PIT); dropped —
-- **The Aubrey Express ** (Free Agent Move): added Max Hurleman (WR - PIT); dropped Audric Estime (RB - NO)
-
-**Thursday, November 26:**
-- **andrewburkhardt1** (Free Agent Move): added New Orleans Saints (DEF - NO); dropped Miami Dolphins (DEF - MIA)
-- **andrewburkhardt1** (Free Agent Move): added Tanner Koziol (TE - JAX); dropped Treylon Burks (WR - WAS)
-- **Boynton Beach Blue Balls** (Free Agent Move): added Jake Moody (K - ATL); dropped Jake Elliott (K - PHI)
-- **andrewburkhardt1** (Free Agent Move): added Tylan Wallace (WR - CLE); dropped Efton Chism III (WR - NE)
-- **andrewburkhardt1** (Free Agent Move): added Jordan James (RB - SF); dropped Malik Benson (WR - LV)
-- **andrewburkhardt1** (Free Agent Move): added Luke McCaffrey (WR - WAS); dropped Darnell Washington (TE - PIT)
-- **KC** (Free Agent Move): added —; dropped Tai Felton (WR - MIN)
-
-**Friday, November 27:**
-- **andrewburkhardt1** (Free Agent Move): added DJ Uiagalelei (QB - LAC); dropped Jerry Jeudy (WR - CLE)
-- **andrewburkhardt1** (Free Agent Move): added Josh Johnson (QB - ARI); dropped DJ Uiagalelei (QB - LAC)
-- **andrewburkhardt1** (Free Agent Move): added DJ Uiagalelei (QB - LAC); dropped Josh Johnson (QB - ARI)
-
-**Saturday, November 28:**
-- **The Aubrey Express ** (Waiver Claim ($11 FAAB)): added Jerry Jeudy (WR - CLE); dropped Harrison Wallace III (WR - ARI)
-- **Boynton Beach Blue Balls** (Free Agent Move): added Brady Russell (RB - SEA); dropped Tyrone Tracy Jr. (RB - NYG)
-
-**Sunday, November 29:**
-- **andrewburkhardt1** (Free Agent Move): added Dylan Laube (RB - LV); dropped Kyle Juszczyk (FB - SF)
-- **Boynton Beach Blue Balls** (Free Agent Move): added Andrew Beck (RB - NYJ); dropped Jordan Mason (RB - MIN)
-- **Boynton Beach Blue Balls** (Free Agent Move): added Rasheen Ali (RB - BAL); dropped —
-- **A FOOTBALL TEAM** (Free Agent Move): added —; dropped James Conner (RB - ARI)
-- **andrewburkhardt1** (Free Agent Move): added Patrick Ricard (FB - NYG); dropped Matt Hibner (TE - BAL)
-- **Roger Goodell** (Free Agent Move): added Cade Otton (TE - TB); dropped Corey Kiner (RB - NE)
-
+_No waiver or free agent moves this week._
 
 ## 🔮 Dynasty Outlook
 
@@ -271,19 +226,19 @@ _Who's built to win beyond this season: every roster aged forward with position-
 
 | Rank | Team | Outlook | 2027 | 2028 | 2029 | Avg starter age | 1sts ('27–'29) | Window |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **Roger Goodell** | 100 | 100 | 100 | 100 | 25.1 | 1 | 🟢 Built to last |
-| 2 | **Balls** | 95 | 96 | 100 | 98 | 25.5 | 0 | 🟢 Built to last |
-| 3 | **Simply Touchdowns** | 92 | 89 | 92 | 95 | 25.0 | 1 | 🟢 Built to last |
-| 4 | **KC** | 82 | 73 | 76 | 77 | 23.9 | 4 | 🟢 Built to last |
-| 5 | **Boynton Beach Blue Balls** | 80 | 75 | 73 | 72 | 26.0 | 4 | 🔵 Rebuilding |
-| 6 | **CeDeez big ones** | 75 | 67 | 67 | 66 | 27.2 | 6 | 🔵 Rebuilding |
+| 1 | **Roger Goodell** | 100 | 100 | 99 | 100 | 25.2 | 1 | 🟢 Built to last |
+| 2 | **Balls** | 95 | 96 | 100 | 99 | 25.5 | 0 | 🟢 Built to last |
+| 3 | **Simply Touchdowns** | 93 | 89 | 93 | 96 | 25.0 | 1 | 🟢 Built to last |
+| 4 | **KC** | 83 | 73 | 76 | 78 | 23.9 | 4 | 🟢 Built to last |
+| 5 | **Boynton Beach Blue Balls** | 81 | 75 | 73 | 73 | 26.0 | 4 | 🔵 Rebuilding |
+| 6 | **CeDeez big ones** | 76 | 67 | 67 | 67 | 27.2 | 6 | 🔵 Rebuilding |
 | 7 | **12 DAY WAR VET** | 74 | 74 | 73 | 73 | 25.9 | 0 | ⚪ Middle of the pack |
-| 8 | **Talking Tua Teenager** | 73 | 71 | 69 | 69 | 26.2 | 2 | ⚪ Middle of the pack |
+| 8 | **Talking Tua Teenager** | 73 | 71 | 69 | 70 | 26.2 | 2 | ⚪ Middle of the pack |
 | 9 | **Tpotts42** | 68 | 68 | 66 | 66 | 26.8 | 1 | ⚪ Middle of the pack |
 | 10 | **andrewburkhardt1** | 68 | 59 | 58 | 58 | 25.4 | 5 | 🔵 Rebuilding |
-| 11 | **The Aubrey Express ** | 61 | 49 | 50 | 51 | 24.0 | 5 | 🔵 Rebuilding |
+| 11 | **The Aubrey Express ** | 62 | 49 | 50 | 52 | 24.0 | 5 | 🔵 Rebuilding |
 | 12 | **A FOOTBALL TEAM** | 59 | 58 | 55 | 55 | 26.9 | 1 | ⚪ Middle of the pack |
-| 13 | **Chud Team** | 58 | 45 | 46 | 48 | 25.1 | 6 | 🔵 Rebuilding |
-| 14 | **BlowPaterno** | 45 | 31 | 32 | 34 | 25.1 | 6 | 🔵 Rebuilding |
+| 13 | **Chud Team** | 58 | 45 | 46 | 49 | 25.1 | 6 | 🔵 Rebuilding |
+| 14 | **BlowPaterno** | 46 | 31 | 32 | 34 | 25.2 | 6 | 🔵 Rebuilding |
 
 Go Giants
