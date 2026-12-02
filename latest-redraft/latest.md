@@ -1,9 +1,11 @@
 ![Diddy Party  logo](https://github.com/user-attachments/assets/64f64aba-8f36-4fdf-be8a-33c77fe2bcc6)
 
-# Diddy Party  — Week 12 — December 01, 2026 Newsletter
+# Diddy Party  — Week 12 — December 02, 2026 Newsletter
 _2026 Season_
 
 ## Commissioner's Notes
+
+_Nothing new was submitted this week — this note carries over from Tuesday, December 1._
 
 12-0 😏
 
@@ -11,47 +13,58 @@ _2026 Season_
 
 🥇 THE "UNDEFEATED AND UNBOTHERED" AWARD
 Winner: Jahmyr-oquai
-12-0. Jahmyr Gibbs went full video-game cheat code with 53.70 points, and this team is sitting on a +30.3 luck index like it's just vibes. It's not luck when you're also just better than everyone, it's bullying with extra steps.
 
-🖕 THE "GETTING SMOKED BY YOUR OWN DEFENSE'S COUSIN" AWARD
+12-0. Jahmyr Gibbs went off for 53.70 points by himself, more than four entire teams scored total, and you're still out here dropping Mark Andrews like he owes you money. You're +30.3 in luck index, which means even the fucking math is embarrassed for the rest of this league.
+
+🩸 THE "GETTING YOUR ASS BEAT BY A DEFENSE" AWARD
 Winner: Ne-Tuten-yahu
-84.66 points. Lost by 61.60. You dropped the Chiefs defense for the Bucs defense mid-collapse like rearranging deck chairs on a ship that's already underwater. 5-7 and -12.1 luck somehow isn't even your saddest number this week.
 
-🩸 THE "DEATH BY A THOUSAND PAPER CUTS" AWARD
-Winner: Balls
-DeVonta Smith dropped 45.50 points on you — wait, for you — and you still lost by 61.42. That means everyone else on your roster combined to contribute basically a bye week. You also benched Aaron Rodgers for Geno Smith, which is a bold way to say "I give up but make it a QB2."
+84.66 points. You lost by 61.60. The Pittsburgh Steelers DEFENSE scored 30 points against you — a unit, a collective, a group of large angry men — and almost outscored your entire fucking roster solo. Omarion Hampton's 24.90 was nice, it just wasn't enough to keep you from looking like a crime scene.
 
-💅 THE "CLOSE ENOUGH TO SMELL IT" AWARD
-Winner: Purdy Good at Getting Off
-A nail-biting 10-point win over Tee Time, your tightest margin of the week. Jonathan Taylor went off for 37.40 and you still only scraped by. 4-8 on the year and a -6.8 luck score says the universe is not currently in the business of doing you favors.
-
-🤡 THE "PARTICIPATION TROPHY FOR SHOWING UP AT ALL" AWARD
-Winner: Tee Time
-3-9, dead last in points for at 1220.30, and a -3.8 luck index just to add insult to injury. Carnell Tate's 24.10 was your best player and even he looked embarrassed to be here.
-
-💣 THE "NUCLEAR OPTION" AWARD
-Winner: DomOfTheMFYear
-Your Pittsburgh Steelers defense put up 30.00 points — more than some people's entire QB1 — on the way to smoking Ne-Tuten-yahu by 61.60. A -11.4 luck index says you've been quietly getting screwed all year, but this week you did the screwing.
-
-🍑 THE "DOUBLE TROUBLE RUNNING BACK ORGY" AWARD
+💥 THE "NUCLEAR GODDAMN LAUNCH CODE" AWARD
 Winner: Picken my ass
-Chuba Hubbard (48.00) AND Javonte Williams (37.80) in the same lineup is just unfair, like bringing two dates to prom and both of them actually liking you. 178.64 total, 61.42-point beatdown of Balls, 9-3 on the season. Disgustingly efficient.
 
-🎯 THE "SHOWED UP, SCORED A TON, STILL FEELS LIKE A LOSS BECAUSE THE RECORD'S TRASH" AWARD
+178.64 points and you still only won by 61.42, because Balls decided to show up too. Chuba Hubbard (48.00) and Javonte Williams (37.80) combined to run for more points than most teams manage in a week. This wasn't a lineup, it was a warcrime.
+
+🫠 THE "AT LEAST YOUR WR WENT OFF" AWARD
+Winner: Balls
+
+You lost by 61 points and your season is circling the drain at 5-7, but DeVonta Smith dropped 45.50 points on a team that still lost by double digits. Somebody tell Smith he's on the wrong roster, because this ship is taking on water.
+
+🎯 THE "FINISH HIM" FINAL BLOW AWARD
 Winner: za island animals
-180.94 points — the single highest score of the entire week — and you're still 4-8 with a brutal -18.2 luck index, the worst in the league. Rhamondre Stevenson went for 46.00 and Joe Milton, freshly plucked off waivers, dropped 36.74 in his first start. Pure chaos, pure stats, zero reward.
 
-🧮 THE "MATH IS MATHING AGAINST YOU" AWARD
+180.94 points, the highest score of anyone this week, and you still needed every bit of it because Puka and rally hung 142 on you. Rhamondre Stevenson went for 46, Joe Milton (yes, Joe Milton) threw for 36.74, and somehow your luck index still sits at a miserable -18.2. The football gods hate you specifically.
+
+😮‍💨 THE "WON BY A FIELD GOAL'S WORTH OF STRESS" AWARD
+Winner: Purdy Good at Getting Off
+
+A 10-point win over Tee Time, your closest sweat of the week, powered by Jonathan Taylor's 37.40. Still sitting at 4-8 with a -6.8 luck score, so congrats on the one week the universe let you win one outright instead of just flipping you off.
+
+🧟 THE "MATHEMATICALLY STILL ALIVE, EMOTIONALLY DEAD" AWARD
+Winner: Tee Time
+
+3-9, lost by 10, all-play record of 38-94. That's not a typo, that's a cry for help written in box scores. Carnell Tate's 24.10 was cute but you're currently the worst all-play team in the entire league and everybody knows it.
+
+🏟️ THE "DEFENSE WINS CHAMPIONSHIPS (ALLEGEDLY)" AWARD
+Winner: DomOfTheMFYear
+
+The Pittsburgh Steelers DEF dropped 30 points for you, more than Bryce Young (26.16) or Chris Olave (22.40), and you rode it to a 61.60-point beatdown of Ne-Tuten-yahu. Too bad you're still 5-7 and -11.4 in luck, because apparently scoring a lot doesn't matter when you do it against the wrong teams all season.
+
+📉 THE "LOOK GOOD, PLAY BAD" AWARD
 Winner: Puka and rally
-142.00 points is nothing to be ashamed of, except you lost by 38.94 anyway, and your -12.1 luck index is the league's second-worst. Bucky Irving's 36.70 and Caleb Williams' 31.30 were great. They were also apparently not enough, because 3-9 doesn't lie.
 
-🏈 THE "QUIETLY FINE, LOUDLY FORGETTABLE" AWARD
-Winner: MarlBurrow Man
-114.74 points, lost by 32.10, sitting dead even at 0.0 luck like the most "meh" stat line in the entire league. D'Andre Swift's 25.70 was your top guy. You also benched a tight end for Mack Hollins this week, truly a statement move for a 6-6 team going nowhere fast.
+Bucky Irving went for 36.70, Caleb Williams threw for 31.30, and you still dropped 142 points in a loss. 3-9 on the year with a brutal -12.1 luck index — you're out here playing well enough to make the standings feel personally insulting.
 
-🚀 THE "ROAD GRADER" AWARD
-Winner: Throwsa parks
-Blake Corum (33.50) and Bijan Robinson (31.30) just bulldozed Just take the $50 💸 by 40.18 points. 8-4, climbing, and a +5.3 luck score suggests the breaks are finally going your way after a long season of grinding it out.
+🤡 THE "WHY EVEN BOTHER WITH WAIVERS" AWARD
+Winner: Jahmyr-oquai
+
+You're 12-0, you just put up 146.84 behind a historic Gibbs game, and your big move this week was dropping Malik Washington and Mark Andrews for absolutely nobody. When you're this far ahead you don't need the waiver wire, you need a hobby.
+
+🪦 THE "DEAD TEAM WALKING" AWARD
+Winner: Just take the $50 💸
+
+8-4 and still somehow feels like it's slipping — you lost by 40.18 this week despite C.J. Stroud's 30.54 and James Cook's 25.00. Your luck index of +15.2 says the standings have been propping you up all year, and Throwsa parks just reminded you what happens when the wins stop covering for you.
 
 ## Matchup Recap
 
@@ -66,8 +79,8 @@ Blake Corum (33.50) and Bijan Robinson (31.30) just bulldozed Just take the $50 
 
 _Both teams top 7 in the league; picked for being the closest projected matchups, highest combined projection as the tiebreaker._
 
-- **Jahmyr-oquai** (proj 110.9) vs **Throwsa parks** (proj 115.0) — combined 225.9, projected margin 4.1
-- **Picken my ass** (proj 100.5) vs **DomOfTheMFYear** (proj 108.6) — combined 209.0, projected margin 8.1
+- **Jahmyr-oquai** (proj 114.4) vs **Throwsa parks** (proj 118.3) — combined 232.8, projected margin 3.9
+- **Picken my ass** (proj 114.2) vs **DomOfTheMFYear** (proj 109.6) — combined 223.9, projected margin 4.6
 
 ## Closest Games
 
@@ -123,16 +136,16 @@ _10,000 simulations of the last 2 regular-season weeks and the 6-team playoff, b
 
 | Team | Record | Playoffs | Bye | Title | vs. Last Week |
 |---|---|---|---|---|---|
+| **Picken my ass** | 9-3 | 100% | 93% | 35% | ▲ 3% |
 | **Jahmyr-oquai** | 12-0 | 100% | 100% | 34% | ▼ 6% |
-| **Picken my ass** | 9-3 | 100% | 92% | 30% | ▼ 2% |
-| **Throwsa parks** | 8-4 | 100% | 7% | 17% | ▲ 5% |
-| **Just take the $50 💸** | 8-4 | 100% | 2% | 5% | ▼ 3% |
-| **MarlBurrow Man** | 6-6 | 93% | <1% | 7% | ▲ 2% |
-| **DomOfTheMFYear** | 5-7 | 50% | <1% | 4% | ▲ 2% |
-| **za island animals** | 4-8 | 19% | <1% | 2% | ▲ 2% |
-| **Balls** | 5-7 | 17% | <1% | <1% | — |
-| **Ne-Tuten-yahu** | 5-7 | 14% | <1% | <1% | — |
-| **Purdy Good at Getting Off** | 4-8 | 7% | <1% | <1% | — |
+| **Throwsa parks** | 8-4 | 100% | 5% | 16% | ▲ 4% |
+| **Just take the $50 💸** | 8-4 | 100% | 1% | 4% | ▼ 3% |
+| **MarlBurrow Man** | 6-6 | 93% | <1% | 5% | — |
+| **DomOfTheMFYear** | 5-7 | 48% | <1% | 3% | ▲ 2% |
+| **Balls** | 5-7 | 20% | <1% | <1% | — |
+| **za island animals** | 4-8 | 17% | <1% | 2% | ▲ 2% |
+| **Ne-Tuten-yahu** | 5-7 | 15% | <1% | <1% | — |
+| **Purdy Good at Getting Off** | 4-8 | 8% | <1% | <1% | — |
 | **Tee Time** | 3-9 | <1% | <1% | <1% | — |
 | **Puka and rally** | 3-9 | <1% | <1% | <1% | — |
 
@@ -184,24 +197,9 @@ _Ranks managers by total estimated trade value won across every trade since the 
 
 ## Waiver Wire / Free Agency This Week
 
-**Wednesday, November 25:**
-- **Balls** (Waiver Claim): added Geno Smith (QB - NYJ); dropped Aaron Rodgers (QB - FA)
-- **Jahmyr-oquai** (Waiver Claim): added Jack Bech (WR - LV); dropped Elic Ayomanor (WR - TEN)
-- **Throwsa parks** (Waiver Claim): added New York Jets (DEF - NYJ); dropped Buffalo Bills (DEF - BUF)
-- **DomOfTheMFYear** (Waiver Claim): added Jalen Coker (WR - CAR); dropped Pat Bryant (WR - DEN)
-- **Jahmyr-oquai** (Free Agent Move): added Jason Sanders (K - NYJ); dropped Spencer Shrader (K - IND)
-- **Just take the $50 💸** (Free Agent Move): added Washington Commanders (DEF - WAS); dropped Chicago Bears (DEF - CHI)
-- **Ne-Tuten-yahu** (Free Agent Move): added —; dropped Roman Wilson (WR - PIT)
-
-**Thursday, November 26:**
-- **Ne-Tuten-yahu** (Free Agent Move): added Tampa Bay Buccaneers (DEF - TB); dropped Kansas City Chiefs (DEF - KC)
-- **za island animals** (Free Agent Move): added Joe Milton (QB - PHI); dropped Tank Dell (WR - HOU)
-
-**Friday, November 27:**
-- **Jahmyr-oquai** (Free Agent Move): added Josh Cameron (WR - JAX); dropped Jack Bech (WR - LV)
-
-**Sunday, November 29:**
-- **MarlBurrow Man** (Free Agent Move): added Mack Hollins (WR - NE); dropped Michael Mayer (TE - LV)
+**Tuesday, December 1:**
+- **Jahmyr-oquai** (Free Agent Move): added —; dropped Malik Washington (WR - MIA)
+- **Jahmyr-oquai** (Free Agent Move): added —; dropped Mark Andrews (TE - BAL)
 
 
 ## Top 5 Highest-Value Waiver Pickups
