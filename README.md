@@ -4,7 +4,7 @@ Fun little project to create a fantasy football newsletter for me and my friend'
 ## Weekly newsletter generator
 
 `newsletter.py` pulls data from the public [Sleeper API](https://docs.sleeper.com/)
-for the league (default league ID `1316152885909676032`) and generates a weekly
+for the league and generates a weekly
 recap newsletter as both Markdown and HTML.
 
 The title adapts to the season phase (auto-detected from Sleeper, or override
