@@ -11,49 +11,49 @@ _Nothing new was submitted this week — this note carries over from Tuesday, De
 
 ## 🏆 Week 13 Awards
 
-🏆 THE "SOMEHOW STILL LOSING ANYWAY" AWARD
-Winner: Just take the $50 💸
-You dropped 94.82 points and lost by 41.96, the worst beatdown of the week. Ja'Marr Chase went off for 29.20 and your reward was watching your season continue to circle the drain at 8-5. At least the check cleared for somebody.
+🥇 THE "WINNING ISN'T EVEN FUN ANYMORE" AWARD
+Winner: Jahmyr-oquai
+You're 12-1 with a +25.9 luck index, which means the fantasy gods aren't just blessing you, they're paying you to keep playing. You still lost this week 101.98 to Throwsa parks' 120.46, and somehow it doesn't even matter. You made nineteen waiver moves this month and churned through kickers like fleshlights. Please, for the love of god, lose on purpose once.
 
-💀 THE "GET THIS MAN A RESTRAINING ORDER FROM FOOTBALL" AWARD
-Winner: Balls
-70.60 points. Your best player, Kenneth Walker III, scored 17.50 and that was basically a mercy kill. You're 5-8 with 1463.94 PF, the lowest scoring output in the entire league, and this week you proved it's not a fluke, it's a lifestyle.
-
-🎯 THE "CLOSER THAN YOUR THERAPIST WOULD LIKE" AWARD
-Winner: za island animals
-4.70 points. That's the margin between you and Ne-Tuten-yahu, and the closest game of the week. Justin Jefferson went nuclear for 42.40 points, the single best individual performance in the league, and you still almost blew it. Imagine needing a 42-point game just to escape by a touchdown's worth of points.
-
-🔥 THE "DIDDY PARTY MVP" AWARD
-Winner: Tee Time
-136.78 points, second-highest score in the league, behind Carnell Tate's absurd 35.70 and Zach Charbonnet's 31.50. Too bad you're 4-9 and this masterpiece landed in a season that's already in the morgue. Great timing, as always.
-
-🍆 THE "BIGGEST DRAFT BONER WASN'T EVEN NEEDED" AWARD
+🍆 THE "BIGGEST DRAFT BONER" AWARD
 Winner: Purdy Good at Getting Off
-136.92 points, the highest score of the week, and you did it by beating Balls by 66.32 points, the single biggest margin on the slate. Brock Purdy threw for 35.32 and you still somehow sit at 5-8. Congrats on winning a game that was mathematically decided before kickoff.
+136.92 points, your highest number all season, and you're still 5-8 because your defense apparently naps every other week. Brock Purdy dropped 35.32 points on the league and you rewarded him by also starting Trey Smack, a kicker you picked up this same week. Named yourself "Good at Getting Off" and then went 5-8. Tragic.
 
-🐍 THE "LUCKIEST SON OF A BITCH ALIVE" AWARD
+🗑️ THE "BIGGEST TRASH BAG" AWARD
+Winner: Balls
+70.60 points. SEVENTY. Purdy Good at Getting Off beat you by 66.32, meaning your entire roster combined couldn't outscore one dude's fantasy performance from literally this same week. Kenneth Walker led your team with 17.50 points, which is the saddest "team captain" energy I've seen all year.
+
+🔥 THE "SOMEONE CALL THE COPS" AWARD
+Winner: Justin Jefferson (started by za island animals)
+42.40 points from one single human being. za island animals needed every bit of it too, squeaking out a 4.70 margin win over Ne-Tuten-yahu. Jefferson basically carried this team to victory on his back while everyone else on the roster stood around admiring him.
+
+💀 THE "CLOSER THAN YOUR MARRIAGE" AWARD
+Winner: za island animals
+4.70 points. That's the entire margin separating you from Ne-Tuten-yahu and a brutal Week 13 L. You're -13.3 on the luck index for the season but this week you cashed in every chip you had left. Enjoy it, it won't last.
+
+🚽 THE "GOT ABSOLUTELY SMOKED" AWARD
+Winner: Purdy Good at Getting Off
+66.32 points. That's not a loss margin, that's a restraining order. You put up 136.92 and still only beat Balls by that much, which says more about Balls than it does about you, but we're piling on anyway because 66 points is comedy.
+
+🎯 THE "NICE TRY, SPORT" AWARD
 Winner: Jahmyr-oquai
-12-1 with a luck index of +25.9, the single most absurd number on this entire sheet. Your all-play record is 95-48, meaning you've been getting outplayed by the field all year and still can't lose. You lost this week by 18.48 to Throwsa parks and it genuinely doesn't matter because you're still basically unkillable at 1918.82 PF.
+You dropped Josh Allen's 21.68 and Jahmyr Gibbs' 21.00 into your top 3 and still only scraped 101.98 points, your lowest of these matchups, and LOST to Throwsa parks. 12-1 with a loss this ugly is almost impressive. Almost.
 
-⚰️ THE "CURSED BY THE FOOTBALL GODS" AWARD
+🧻 THE "I'D RATHER WATCH PAINT DRY" AWARD
+Winner: Tee Time
+136.78 points, second highest score of the week, led by Carnell Tate's 35.70 and Zach Charbonnet's 31.50. And you're still 4-9. Your luck index sits at -2.8 because apparently none of this matters when your season's already in the toilet.
+
+🤡 THE "WASTED A WHOLE BULLPEN" AWARD
+Winner: Just take the $50 💸
+Ja'Marr Chase went off for 29.20 points and your team still only mustered 94.82 total, getting demolished by Tee Time 136.78 to 94.82, a 41.96 point beatdown. You're 8-5 but this week you played like you actually took the $50 and ran.
+
+🏆 THE "QUIETLY GOOD AT THIS" AWARD
+Winner: Picken my ass
+129.22 points, a 20.52 point win over DomOfTheMFYear, and Rome Odunze going for 33.40. You're 10-3 and still somehow making the most waiver moves in the league trying to min-max a team that's already crushing it. Relax, you're fine.
+
+😤 THE "MATHEMATICALLY CURSED" AWARD
 Winner: DomOfTheMFYear
-Luck index of -14.0, the worst in the league. You're 5-8 despite an all-play record of 75-68, meaning the schedule maker personally hates you. Cam Ward dropped 26.10 this week in his Cam Ward debut and you still lost by 20.52 to Picken my ass. Dropping Stafford for this didn't flip the script.
-
-🎲 THE "I WOULD RATHER WATCH PAINT DRY" AWARD
-Winner: Puka and rally
-121.36 points in a win over MarlBurrow Man, but your luck index sits at -9.1 and you're 4-9 anyway. Christian Watson's 26.30 and Caleb Williams' 21.16 carried you to one of only four wins all year. Enjoy it, there might not be another.
-
-📉 THE "TRANSACTION ADDICT NEEDS AN INTERVENTION" AWARD
-Winner: Jahmyr-oquai
-You made roughly a dozen waiver moves this week alone, cycling kickers like Drew Stevens in and out twice, dropping Marvin Harrison Jr. after owning him for maybe a day. You're 12-1. You didn't need any of this. This is a man throwing darts at a board that's already on fire from winning too much.
-
-🪦 THE "DEAD MAN WALKING WITH A SMILE" AWARD
-Winner: MarlBurrow Man
-101.26 points, lost by 20.10 to Puka and rally. Jordan Love threw for 29.76 and it bought you nothing. 6-7 on the year with a -1.4 luck index, which means you're not even cursed, you're just mediocre, and that might be worse.
-
-🧟 THE "ZOMBIE SEASON" AWARD
-Winner: Ne-Tuten-yahu
-107.90 points lost in the closest game of the week by a razor-thin 4.70. Patrick Mahomes managed only 19.20 for you, which tells you everything about how this season's gone. 5-8, and somehow still showing a pulse every single week just to get euthanized late.
+-14.0 luck index, worst in the league. Cam Ward threw for 26.10 in his first start for you after you dropped Stafford, and it still wasn't enough in a 20.52 loss to Picken my ass. The universe owes you one, DomOfTheMFYear. It owes you like six, actually.
 
 ## Matchup Recap
 
@@ -68,8 +68,8 @@ Winner: Ne-Tuten-yahu
 
 _Both teams top 7 in the league; picked for being the closest projected matchups, highest combined projection as the tiebreaker._
 
-- **Picken my ass** (proj 112.7) vs **za island animals** (proj 112.8) — combined 225.5, projected margin 0.1
-- **Jahmyr-oquai** (proj 121.0) vs **Just take the $50 💸** (proj 96.5) — combined 217.5, projected margin 24.5
+- **Picken my ass** (proj 113.1) vs **za island animals** (proj 109.6) — combined 222.7, projected margin 3.6
+- **Jahmyr-oquai** (proj 126.9) vs **Just take the $50 💸** (proj 97.4) — combined 224.4, projected margin 29.5
 
 ## Closest Games
 
@@ -125,20 +125,20 @@ _10,000 simulations of the last 1 regular-season weeks and the 6-team playoff, b
 
 | Team | Record | Playoffs | Bye | Title | vs. Last Week |
 |---|---|---|---|---|---|
-| **Jahmyr-oquai** | 12-1 | 100% | 100% | 35% | ▲ 1% |
-| **Picken my ass** | 10-3 | 100% | >99% | 34% | ▼ 2% |
-| **Throwsa parks** | 9-4 | 100% | <1% | 14% | ▼ 2% |
+| **Jahmyr-oquai** | 12-1 | 100% | 100% | 37% | ▲ 3% |
+| **Picken my ass** | 10-3 | 100% | >99% | 32% | ▼ 3% |
+| **Throwsa parks** | 9-4 | 100% | <1% | 14% | ▼ 3% |
 | **Just take the $50 💸** | 8-5 | 100% | <1% | 4% | — |
 | **MarlBurrow Man** | 6-7 | 97% | <1% | 6% | — |
-| **za island animals** | 5-8 | 40% | <1% | 4% | ▲ 2% |
-| **DomOfTheMFYear** | 5-8 | 35% | <1% | 2% | ▼ 1% |
-| **Purdy Good at Getting Off** | 5-8 | 28% | <1% | 1% | ▲ 1% |
+| **za island animals** | 5-8 | 38% | <1% | 3% | ▲ 2% |
+| **DomOfTheMFYear** | 5-8 | 33% | <1% | 2% | ▼ 2% |
+| **Purdy Good at Getting Off** | 5-8 | 31% | <1% | 2% | ▲ 2% |
 | **Ne-Tuten-yahu** | 5-8 | <1% | <1% | <1% | — |
 | **Balls** | 5-8 | <1% | <1% | <1% | — |
 | **Tee Time** | 4-9 | <1% | <1% | <1% | — |
 | **Puka and rally** | 4-9 | <1% | <1% | <1% | — |
 
-**Biggest mover: za island animals, title odds up 2% since last week.**
+**Biggest mover: Jahmyr-oquai, title odds up 3% since last week.**
 
 ## Luck Index
 
@@ -214,6 +214,11 @@ _Ranks managers by total estimated trade value won across every trade since the 
 
 **Sunday, December 6:**
 - **Throwsa parks** (Free Agent Move): added Drew Stevens (K - WAS); dropped Cairo Santos (K - CHI)
+
+**Tuesday, December 8:**
+- **Jahmyr-oquai** (Free Agent Move): added —; dropped Sam Roush (TE - CHI)
+- **Jahmyr-oquai** (Free Agent Move): added —; dropped Josh Cameron (WR - JAX)
+- **DomOfTheMFYear** (Free Agent Move): added —; dropped Chig Okonkwo (TE - WAS)
 
 
 ## Top 5 Highest-Value Waiver Pickups
