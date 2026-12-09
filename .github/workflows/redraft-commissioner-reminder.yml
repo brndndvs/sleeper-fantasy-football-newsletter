@@ -11,21 +11,43 @@ on:
 
 permissions:
   contents: read
+  actions: read
+
+# One run at a time: a GitHub schedule tick and an external cron-job.org
+# dispatch can land in the same minute, and the second must see what the
+# first already emailed instead of racing it.
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 
 jobs:
   send-reminder:
     runs-on: ubuntu-latest
     steps:
+      - name: Skip if a reminder already went out in the last 12 hours
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since=$(date -u -d '12 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          sent=$(gh api "repos/${{ github.repository }}/actions/workflows/redraft-commissioner-reminder.yml/runs?status=success&created=%3E%3D$since" --jq '.total_count')
+          echo "Successful runs since $since: $sent"
+          echo "skip=$([ "$sent" -gt 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
       - uses: actions/checkout@v4
+        if: steps.guard.outputs.skip != 'true'
 
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
       - name: Email redraft commissioner reminder
+        if: steps.guard.outputs.skip != 'true'
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
