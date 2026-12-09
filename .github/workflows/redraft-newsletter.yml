@@ -27,11 +27,22 @@ on:
 permissions:
   contents: write
 
+# One run at a time: a GitHub schedule tick and an external cron-job.org
+# dispatch can land in the same minute, and the second must see what the
+# first already sent instead of racing it.
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   send-newsletter:
     runs-on: ubuntu-latest
     steps:
+      # Latest main, not the commit that triggered the run: a run queued
+      # behind another must see the .last_sent.json marker it just committed.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -90,4 +101,8 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add latest-redraft/
           git diff --staged --quiet || git commit -m "Update latest redraft newsletter [skip ci]"
+          # Rebase onto anything pushed meanwhile (e.g. the other league's
+          # newsletter) so the sent marker always lands -- a lost marker would
+          # let a later run resend the same week.
+          git pull --rebase origin main
           git push

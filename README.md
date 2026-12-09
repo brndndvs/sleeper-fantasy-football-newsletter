@@ -1,6 +1,9 @@
 # sleeper-fantasy-football-newsletter
 Fun little project to create a fantasy football newsletter for me and my friend's dynasty league.
 
+The weekly sends are triggered by cron-job.org, with GitHub's own schedule as a
+fallback. See [SCHEDULING.md](SCHEDULING.md) for setup and yearly upkeep.
+
 ## Weekly newsletter generator
 
 `newsletter.py` pulls data from the public [Sleeper API](https://docs.sleeper.com/)
