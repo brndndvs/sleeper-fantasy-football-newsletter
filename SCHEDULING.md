@@ -92,9 +92,12 @@ commissioner.
 - **Titles:** the regular-season issues say "Week N". The playoff issues say
   "Playoffs", "Semifinals" or "Finals", worked out from each league's playoff
   settings on Sleeper.
-- **After the championship:** once the league's final week is recapped, the
-  weekly runs stop sending. They log "Season complete" and resume on their own
-  when Sleeper moves into the offseason after the Super Bowl.
+- **Offseason pause:** once a league's championship week has been recapped,
+  that league's newsletter and commissioner reminder stop going out. They stay
+  paused through the NFL postseason and the offseason, then start again on
+  their own when Sleeper's preseason begins in August. The weekly runs still
+  happen, but they log why they skipped and send nothing. To send one anyway,
+  run the workflow by hand with a week number.
 - **Weekly awards:** if the Claude model they use is ever retired, they switch
   to the newest available Sonnet model on their own.
 
