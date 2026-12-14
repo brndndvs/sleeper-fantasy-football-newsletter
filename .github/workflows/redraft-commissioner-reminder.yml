@@ -57,4 +57,5 @@ jobs:
           COMMISSIONER_EMAIL: ${{ secrets.REDRAFT_COMMISSIONER_EMAIL }}
         run: |
           python newsletter.py --remind-commissioner \
+            --league-id 1312089746436030464 \
             --commissioner-form-url "https://docs.google.com/forms/d/e/1FAIpQLScN_wePZ6xIOZh3F-nN6igVkpy3T4pa1vkul6ejeRejc_J0fw/viewform"

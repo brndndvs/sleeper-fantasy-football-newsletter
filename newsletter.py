@@ -3078,13 +3078,19 @@ def resolve_current_league_id(league_id: str, *, max_users: int = 4) -> str:
     return league_id
 
 
-def season_complete(league_id: str, week: int) -> bool:
-    """True once the fantasy season is over -- the NFL postseason, or a week past
-    the league's championship -- so there's no new week to recap."""
-    if get_nfl_state().get("season_type") == "post":
-        return True
+def newsletter_paused(league_id: str, week: int) -> Optional[str]:
+    """Why no newsletter goes out for `week`, or None if one should. Newsletters
+    run from the preseason through the league's championship, then pause for the
+    NFL postseason and the offseason until the next preseason starts."""
+    season_type = get_nfl_state().get("season_type")
+    if season_type == "off":
+        return "it's the offseason -- newsletters pause until the preseason"
+    if season_type == "post":
+        return "the fantasy season is over (NFL postseason) -- newsletters pause until the preseason"
     weeks = playoff_weeks(get_league(league_id) or {})
-    return bool(weeks) and week > max(weeks)
+    if weeks and week > max(weeks):
+        return f"week {week} is past the championship -- newsletters pause until the preseason"
+    return None
 
 
 def determine_week(league_id: str, explicit_week: Optional[int]) -> int:
@@ -3248,6 +3254,18 @@ def main(argv: Optional[list[str]] = None) -> int:
     args = parser.parse_args(argv)
 
     if args.remind_commissioner:
+        # No reminder when tomorrow's newsletter won't go out. On a Monday night,
+        # Sleeper's current week is the one Tuesday's newsletter recaps. If
+        # Sleeper can't be reached, send the reminder anyway.
+        try:
+            league_id = resolve_current_league_id(args.league_id)
+            paused = newsletter_paused(league_id, int(get_nfl_state().get("week") or 0))
+        except SleeperAPIError as exc:
+            print(f"Couldn't check the season with Sleeper, sending the reminder anyway ({exc})", file=sys.stderr)
+            paused = None
+        if paused:
+            print(f"Skipping commissioner reminder: {paused}.", file=sys.stderr)
+            return 0
         required = ["SMTP_HOST", "SMTP_USERNAME", "SMTP_PASSWORD", "FROM_EMAIL", "COMMISSIONER_EMAIL"]
         missing = [key for key in required if not os.environ.get(key)]
         if missing:
@@ -3281,12 +3299,9 @@ def main(argv: Optional[list[str]] = None) -> int:
     try:
         args.league_id = resolve_current_league_id(args.league_id)
         week = determine_week(args.league_id, args.week)
-        if args.week is None and season_complete(args.league_id, week):
-            print(
-                f"Season complete for league {args.league_id} (week {week} is past its championship) "
-                "-- nothing new to recap, so no newsletter this week.",
-                file=sys.stderr,
-            )
+        paused = newsletter_paused(args.league_id, week) if args.week is None else None
+        if paused:
+            print(f"No newsletter for league {args.league_id}: {paused}.", file=sys.stderr)
             return 0
         print(f"Generating newsletter for league {args.league_id}, week {week}...", file=sys.stderr)
         players = get_players(force_refresh=args.refresh_players)
