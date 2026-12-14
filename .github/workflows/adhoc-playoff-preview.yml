@@ -1,0 +1,35 @@
+name: Adhoc Playoff Preview
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Render previews (no email/SMS secrets, nothing is sent)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python _adhoc_playoff_preview.py --week 14 --output-dir preview/dynasty --latest-dir preview-latest/dynasty \
+            --league-logo-url "https://github.com/user-attachments/assets/d9830c50-3fc5-4241-9d2d-5e0029eb343d" \
+            --weekly-awards \
+            --awards-exclude-teams "BlowPaterno,Boynton Beach Blue Balls,Larkinsjacob,andrewburkhardt1,The Aubrey Express,CeDeez big ones,Chud Team" \
+            --hide-waiver-pickups --hide-draft-value-tracker --best-gm-leaderboard --dynasty-outlook
+          python _adhoc_playoff_preview.py --week 14 --league-id 1312089746436030464 --league-type redraft \
+            --output-dir preview/redraft --latest-dir preview-latest/redraft \
+            --commissioner-notes-csv-url "https://docs.google.com/spreadsheets/d/e/2PACX-1vSLoJKRe8VMv1r_mU9sX_zNOJJXT_cxyU1NyYvDJdmGkADrQ1Dqg13BkEmy-dI5cuuOfptBHgf0YErA/pub?gid=1044733345&single=true&output=csv" \
+            --league-logo-url "https://github.com/user-attachments/assets/64f64aba-8f36-4fdf-be8a-33c77fe2bcc6" \
+            --weekly-awards --no-rivalry-week --best-gm-leaderboard
+      - uses: actions/upload-artifact@v4
+        with:
+          name: playoff-preview
+          path: preview/
