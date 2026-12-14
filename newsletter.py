@@ -1513,6 +1513,20 @@ def playoff_round_label(league: dict, week: int) -> Optional[str]:
     return "Playoffs"
 
 
+def playoff_issue_label(league: dict, week: int) -> Optional[str]:
+    """Title label for the newsletter recapping `week`. Each issue leads into the
+    next week's games, so it's named for the round coming up: the issue before
+    the first playoff week is "Playoffs", and so on through "Finals". The issue
+    recapping the title game is "Championship"."""
+    upcoming = playoff_round_label(league, week + 1)
+    if upcoming:
+        return upcoming
+    weeks = playoff_weeks(league)
+    if weeks and week == max(weeks):
+        return "Championship"
+    return None
+
+
 def build_championship_odds(
     league_id: str,
     league: dict,
@@ -2043,7 +2057,7 @@ def build_newsletter_data(
         show_draft_value_tracker=show_draft_value_tracker,
         championship_odds=championship_odds,
         dynasty_outlook=dynasty_outlook,
-        playoff_round=playoff_round_label(league, week),
+        playoff_round=playoff_issue_label(league, week),
     )
 
 
