@@ -38,8 +38,10 @@ the repo when they finish.
 1. On GitHub, go to **Settings → Developer settings → Personal access tokens →
    Fine-grained tokens → Generate new token**.
 2. **Token name:** `cron-job.org newsletter`.
-3. **Expiration:** pick the longest option offered. Put a reminder in your
-   calendar a week before it expires (see "Yearly upkeep").
+3. **Expiration:** choose **No expiration** if GitHub offers it for your
+   account; then you never have to renew it. Otherwise pick the longest option
+   and put a reminder in your calendar a week before it expires (see "Yearly
+   upkeep").
 4. **Repository access:** *Only select repositories* →
    `sleeper-fantasy-football-newsletter`.
 5. **Permissions → Repository permissions → Actions: Read and write.** Leave
@@ -85,6 +87,17 @@ The other three jobs use the same token and permission. If this test works,
 they will too. Testing a commissioner reminder job would actually email the
 commissioner.
 
+## Through the season
+
+- **Titles:** the regular-season issues say "Week N". The playoff issues say
+  "Playoffs", "Semifinals" or "Finals", worked out from each league's playoff
+  settings on Sleeper.
+- **After the championship:** once the league's final week is recapped, the
+  weekly runs stop sending. They log "Season complete" and resume on their own
+  when Sleeper moves into the offseason after the Super Bowl.
+- **Weekly awards:** if the Claude model they use is ever retired, they switch
+  to the newest available Sonnet model on their own.
+
 ## Day-to-day
 
 - **If a run fails,** GitHub emails you (the repo owner), and so does
@@ -98,18 +111,17 @@ commissioner.
 
 ## Yearly upkeep
 
-- **GitHub token:** create a new one before the old one expires (step 1). Then
-  paste it into the `Authorization` header of all four cron-job.org jobs.
-- **New Sleeper season:** when a league renews, Sleeper gives it a new league
-  ID. You can see it in the league's URL on sleeper.com. Update:
-  - Dynasty: `DEFAULT_LEAGUE_ID` in `newsletter.py`
-  - Diddy Party: the `--league-id` value in `.github/workflows/redraft-newsletter.yml`
-- **Best GM window:** `GM_LEADERBOARD_START` in `newsletter.py`. Set it to the
-  day after the Super Bowl, which is when the dynasty trading season starts.
+- **GitHub token** (skip if it never expires): create a new one before the old
+  one expires (step 1). Then paste it into the `Authorization` header of all
+  four cron-job.org jobs.
+- **New Sleeper season:** nothing to do. When a league renews, Sleeper gives it
+  a new league ID, and each run follows the link from the old league to the new
+  one by itself. The Best GM window also resets to the day after each Super Bowl
+  automatically.
 - **Tanking teams left out of the dynasty awards:** `--awards-exclude-teams` in
   `.github/workflows/weekly-newsletter.yml`.
 - **Weekly awards:** they need credit on the Anthropic API account that owns
   `ANTHROPIC_API_KEY` (console.anthropic.com). That account is separate from
-  any Claude subscription. If the key runs out of credit or the model named in
-  `DEFAULT_AWARDS_MODEL` (`newsletter.py`) is retired, the newsletter still
-  sends, just without the awards section.
+  any Claude subscription. Turn on auto-reload there so the credit can't run
+  out. If it ever does, the newsletter still sends, just without the awards
+  section.

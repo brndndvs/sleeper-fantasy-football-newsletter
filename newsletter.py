@@ -93,9 +93,8 @@ TRADE_DISPLAY_LIMIT = 5
 
 # The Best GM leaderboard sums each manager's net trade value across every trade
 # since the start of the current dynasty offseason, not the short trailing
-# TRADE_LOOKBACK_DAYS window above. Super Bowl LX is Feb 8, 2026; this anchors
-# to the day after, i.e. the start of this league's current trading period.
-GM_LEADERBOARD_START = datetime(2026, 2, 9, tzinfo=timezone.utc)
+# TRADE_LOOKBACK_DAYS window above -- the day after that season's Super Bowl
+# (see gm_leaderboard_start).
 GM_LEADERBOARD_LIMIT = 5
 
 # Championship Odds: Monte Carlo over the remaining schedule and playoff bracket.
@@ -170,6 +169,7 @@ DEFAULT_AWARDS_MODEL = "claude-sonnet-5"
 # writing task with no need for multi-step reasoning, so thinking is disabled
 # outright below rather than just raising the ceiling.
 AWARDS_MAX_TOKENS = 4000
+AWARDS_FALLBACK_MAX_TOKENS = 16000
 # A competing team's win over an excluded (tanking) team only makes the awards
 # material if it was close -- a blowout of a tanking roster isn't an achievement.
 # A loss to one is always kept.
@@ -1005,6 +1005,19 @@ def build_weekly_stats_packet(
     return "\n".join(lines)
 
 
+def newest_model(headers: dict, *, family: str, exclude: str) -> Optional[str]:
+    """Newest model id containing `family` that the API key can use, other than
+    `exclude` -- the Models API lists the most recently released first."""
+    try:
+        resp = requests.get("https://api.anthropic.com/v1/models", headers=headers, params={"limit": 100}, timeout=30)
+        resp.raise_for_status()
+        models = resp.json().get("data") or []
+    except (requests.RequestException, ValueError) as exc:
+        print(f"Weekly awards: couldn't list models ({exc})", file=sys.stderr)
+        return None
+    return next((m["id"] for m in models if family in m.get("id", "") and m.get("id") != exclude), None)
+
+
 def generate_weekly_awards(
     stats_packet: str, league_name: str, week: int, *, api_key: str, model: str = DEFAULT_AWARDS_MODEL
 ) -> Optional[str]:
@@ -1055,14 +1068,15 @@ def generate_weekly_awards(
         "the actual stat, not wordplay on the team name.\n\n"
         f"--- THIS WEEK'S REAL STATS ---\n{stats_packet}"
     )
+    headers = {
+        "x-api-key": api_key,
+        "anthropic-version": ANTHROPIC_API_VERSION,
+        "content-type": "application/json",
+    }
     try:
         resp = requests.post(
             ANTHROPIC_API_BASE,
-            headers={
-                "x-api-key": api_key,
-                "anthropic-version": ANTHROPIC_API_VERSION,
-                "content-type": "application/json",
-            },
+            headers=headers,
             json={
                 "model": model,
                 "max_tokens": AWARDS_MAX_TOKENS,
@@ -1076,6 +1090,27 @@ def generate_weekly_awards(
             },
             timeout=60,
         )
+        if resp.status_code == 404:
+            # The configured model was retired. Retry once on the newest Sonnet
+            # the key can use, so the awards keep working without a code change.
+            # Newer models reject disabled thinking, so keep it on at low effort
+            # with room in max_tokens for it.
+            fallback = newest_model(headers, family="sonnet", exclude=model)
+            if fallback:
+                print(f"Weekly awards: {model} not found, retrying with {fallback}", file=sys.stderr)
+                model = fallback
+                resp = requests.post(
+                    ANTHROPIC_API_BASE,
+                    headers=headers,
+                    json={
+                        "model": model,
+                        "max_tokens": AWARDS_FALLBACK_MAX_TOKENS,
+                        "system": system_prompt,
+                        "messages": [{"role": "user", "content": user_prompt}],
+                        "output_config": {"effort": "low"},
+                    },
+                    timeout=180,
+                )
         resp.raise_for_status()
         response_data = resp.json()
     except requests.RequestException as exc:
@@ -1446,6 +1481,38 @@ def _bracket_order(size: int) -> list[int]:
     return order
 
 
+def playoff_weeks(league: dict) -> dict[int, int]:
+    """Each playoff week mapped to its round (1 = first round). Rounds come from
+    the bracket size; Sleeper's playoff_round_type 1 makes only the final two
+    weeks long and 2 makes every round two weeks long."""
+    settings = league.get("settings") or {}
+    start = int(settings.get("playoff_week_start") or 0)
+    teams = int(settings.get("playoff_teams") or 0)
+    if start <= 0 or teams < 2:
+        return {}
+    rounds = (teams - 1).bit_length()
+    round_type = int(settings.get("playoff_round_type") or 0)
+    weeks, week = {}, start
+    for r in range(1, rounds + 1):
+        for _ in range(2 if round_type == 2 or (round_type == 1 and r == rounds) else 1):
+            weeks[week] = r
+            week += 1
+    return weeks
+
+
+def playoff_round_label(league: dict, week: int) -> Optional[str]:
+    """'Playoffs', 'Semifinals' or 'Finals' for a playoff week, else None."""
+    weeks = playoff_weeks(league)
+    if week not in weeks:
+        return None
+    rounds = max(weeks.values())
+    if weeks[week] == rounds:
+        return "Finals"
+    if weeks[week] == rounds - 1:
+        return "Semifinals"
+    return "Playoffs"
+
+
 def build_championship_odds(
     league_id: str,
     league: dict,
@@ -1746,6 +1813,7 @@ class NewsletterData:
     show_draft_value_tracker: bool = True
     championship_odds: Optional[dict] = None
     dynasty_outlook: Optional[dict] = None
+    playoff_round: Optional[str] = None
 
     @property
     def title(self) -> str:
@@ -1757,6 +1825,8 @@ class NewsletterData:
                 period = f"Preseason Week {self.week} — {date_str}"
             else:
                 period = f"Preseason — {date_str}"
+        elif self.playoff_round:
+            period = f"{self.playoff_round} — Week {self.week} — {date_str}"
         else:
             period = f"Week {self.week} — {date_str}"
         return f"{self.league_name} — {period}"
@@ -1886,7 +1956,7 @@ def build_newsletter_data(
     top_waiver_pickups = build_top_waiver_pickups(season_transactions, teams, players)
     best_gms = (
         build_gm_trade_leaderboard(
-            season_transactions, teams, players, current_season=current_season, since=GM_LEADERBOARD_START
+            season_transactions, teams, players, current_season=current_season, since=gm_leaderboard_start(current_season)
         )
         if show_gm_leaderboard
         else None
@@ -1973,6 +2043,7 @@ def build_newsletter_data(
         show_draft_value_tracker=show_draft_value_tracker,
         championship_odds=championship_odds,
         dynasty_outlook=dynasty_outlook,
+        playoff_round=playoff_round_label(league, week),
     )
 
 
@@ -1992,6 +2063,14 @@ def trade_net_swings(trade: dict) -> list[tuple[str, int]]:
             swing = 0
         swings.append((team_name, swing))
     return swings
+
+
+def gm_leaderboard_start(season: int) -> datetime:
+    """The day after the Super Bowl that opened this league season's trading
+    period. The Super Bowl is played on the second Sunday of February."""
+    first = date(season, 2, 1)
+    second_sunday = first + timedelta(days=(6 - first.weekday()) % 7 + 7)
+    return datetime.combine(second_sunday + timedelta(days=1), datetime.min.time(), tzinfo=timezone.utc)
 
 
 def build_gm_trade_leaderboard(
@@ -2972,6 +3051,42 @@ def mark_sent(latest_dir: Path, season: str, week: int) -> None:
     )
 
 
+def resolve_current_league_id(league_id: str, *, max_users: int = 4) -> str:
+    """When a Sleeper league renews for a new season it gets a new league ID, and
+    the new league's previous_league_id points back at the old one. Follow that
+    link forward to the league for the current NFL league season, looking through
+    the leagues of the commissioner (then a few other members). Returns the given
+    ID unchanged if the league hasn't renewed yet or anything fails."""
+    try:
+        target = int(get_nfl_state().get("league_season") or 0)
+        league = get_league(league_id) or {}
+        season = int(league.get("season") or 0)
+        while season and season < target:
+            users = sorted(get_users(league_id), key=lambda u: not u.get("is_owner"))[:max_users]
+            renewed = None
+            for user in users:
+                leagues = fetch_json(f"{API_BASE}/user/{user['user_id']}/leagues/nfl/{season + 1}") or []
+                renewed = next((l for l in leagues if str(l.get("previous_league_id")) == str(league_id)), None)
+                if renewed:
+                    break
+            if not renewed:
+                break
+            print(f"League {league_id} renewed for {season + 1} as {renewed['league_id']}", file=sys.stderr)
+            league_id, season = str(renewed["league_id"]), season + 1
+    except (SleeperAPIError, ValueError, KeyError) as exc:
+        print(f"Couldn't check for a renewed league, using {league_id} ({exc})", file=sys.stderr)
+    return league_id
+
+
+def season_complete(league_id: str, week: int) -> bool:
+    """True once the fantasy season is over -- the NFL postseason, or a week past
+    the league's championship -- so there's no new week to recap."""
+    if get_nfl_state().get("season_type") == "post":
+        return True
+    weeks = playoff_weeks(get_league(league_id) or {})
+    return bool(weeks) and week > max(weeks)
+
+
 def determine_week(league_id: str, explicit_week: Optional[int]) -> int:
     if explicit_week is not None:
         return explicit_week
@@ -3046,7 +3161,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         help=(
             "Add a 'Best GM' leaderboard under Trades, ranking the top "
             f"{GM_LEADERBOARD_LIMIT} managers by total trade value won across every trade "
-            f"since {GM_LEADERBOARD_START.strftime('%B %d, %Y')} (recalculated fresh each run)."
+            "since the day after the most recent Super Bowl (recalculated fresh each run)."
         ),
     )
     parser.add_argument(
@@ -3164,7 +3279,15 @@ def main(argv: Optional[list[str]] = None) -> int:
             )
 
     try:
+        args.league_id = resolve_current_league_id(args.league_id)
         week = determine_week(args.league_id, args.week)
+        if args.week is None and season_complete(args.league_id, week):
+            print(
+                f"Season complete for league {args.league_id} (week {week} is past its championship) "
+                "-- nothing new to recap, so no newsletter this week.",
+                file=sys.stderr,
+            )
+            return 0
         print(f"Generating newsletter for league {args.league_id}, week {week}...", file=sys.stderr)
         players = get_players(force_refresh=args.refresh_players)
         data = build_newsletter_data(
