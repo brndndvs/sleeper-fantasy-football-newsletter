@@ -1,6 +1,6 @@
 ![Diddy Party  logo](https://github.com/user-attachments/assets/64f64aba-8f36-4fdf-be8a-33c77fe2bcc6)
 
-# Diddy Party  — Week 13 — December 08, 2026 Newsletter
+# Diddy Party  — Week 13 — December 14, 2026 Newsletter
 _2026 Season_
 
 ## Commissioner's Notes
@@ -11,49 +11,60 @@ _Nothing new was submitted this week — this note carries over from Tuesday, De
 
 ## 🏆 Week 13 Awards
 
-🥇 THE "WINNING ISN'T EVEN FUN ANYMORE" AWARD
+🥇 THE "MATH TEACHER'S PET" AWARD
 Winner: Jahmyr-oquai
-You're 12-1 with a +25.9 luck index, which means the fantasy gods aren't just blessing you, they're paying you to keep playing. You still lost this week 101.98 to Throwsa parks' 120.46, and somehow it doesn't even matter. You made nineteen waiver moves this month and churned through kickers like fleshlights. Please, for the love of god, lose on purpose once.
 
-🍆 THE "BIGGEST DRAFT BONER" AWARD
+12-1. Still lost this week by 18.48 to a team called Throwsa parks. Your luck index is +25.9 which is just a fancy way of saying the fantasy gods have been personally tucking you into bed all season, and even they couldn't be bothered to show up this week.
+
+🍆 THE "BIGGEST DRAFT BONER" PAYOFF AWARD
 Winner: Purdy Good at Getting Off
-136.92 points, your highest number all season, and you're still 5-8 because your defense apparently naps every other week. Brock Purdy dropped 35.32 points on the league and you rewarded him by also starting Trey Smack, a kicker you picked up this same week. Named yourself "Good at Getting Off" and then went 5-8. Tragic.
 
-🗑️ THE "BIGGEST TRASH BAG" AWARD
+136.92 points, the single highest score of the week, and you're still 5-8. Brock Purdy dropped 35.32 on his own, Trey Smack your kicker put up 18.10, and your season record looks like you've been actively trying to lose on purpose just to spite your own name.
+
+💀 THE "NUMBERS DON'T LIE, YOU JUST SUCK" AWARD
 Winner: Balls
-70.60 points. SEVENTY. Purdy Good at Getting Off beat you by 66.32, meaning your entire roster combined couldn't outscore one dude's fantasy performance from literally this same week. Kenneth Walker led your team with 17.50 points, which is the saddest "team captain" energy I've seen all year.
 
-🔥 THE "SOMEONE CALL THE COPS" AWARD
-Winner: Justin Jefferson (started by za island animals)
-42.40 points from one single human being. za island animals needed every bit of it too, squeaking out a 4.70 margin win over Ne-Tuten-yahu. Jefferson basically carried this team to victory on his back while everyone else on the roster stood around admiring him.
+70.60 points. Not a typo. Your best player, Kenneth Walker III, mustered 17.50 and your second-best starter is a tight end who scored less than your kicker drama deserves. You got beat by 66.32 points, which is less a loss and more a crime scene.
 
-💀 THE "CLOSER THAN YOUR MARRIAGE" AWARD
+🎯 THE "CLOSEST THING TO A PULSE" AWARD
 Winner: za island animals
-4.70 points. That's the entire margin separating you from Ne-Tuten-yahu and a brutal Week 13 L. You're -13.3 on the luck index for the season but this week you cashed in every chip you had left. Enjoy it, it won't last.
 
-🚽 THE "GOT ABSOLUTELY SMOKED" AWARD
-Winner: Purdy Good at Getting Off
-66.32 points. That's not a loss margin, that's a restraining order. You put up 136.92 and still only beat Balls by that much, which says more about Balls than it does about you, but we're piling on anyway because 66 points is comedy.
+4.70 points. That's the margin you squeaked by Ne-Tuten-yahu with, thanks entirely to Justin Jefferson going nuclear for 42.40 points, the single best individual performance of the week. Everyone else on your roster combined to contribute basically a rounding error.
 
-🎯 THE "NICE TRY, SPORT" AWARD
-Winner: Jahmyr-oquai
-You dropped Josh Allen's 21.68 and Jahmyr Gibbs' 21.00 into your top 3 and still only scraped 101.98 points, your lowest of these matchups, and LOST to Throwsa parks. 12-1 with a loss this ugly is almost impressive. Almost.
-
-🧻 THE "I'D RATHER WATCH PAINT DRY" AWARD
-Winner: Tee Time
-136.78 points, second highest score of the week, led by Carnell Tate's 35.70 and Zach Charbonnet's 31.50. And you're still 4-9. Your luck index sits at -2.8 because apparently none of this matters when your season's already in the toilet.
-
-🤡 THE "WASTED A WHOLE BULLPEN" AWARD
-Winner: Just take the $50 💸
-Ja'Marr Chase went off for 29.20 points and your team still only mustered 94.82 total, getting demolished by Tee Time 136.78 to 94.82, a 41.96 point beatdown. You're 8-5 but this week you played like you actually took the $50 and ran.
-
-🏆 THE "QUIETLY GOOD AT THIS" AWARD
-Winner: Picken my ass
-129.22 points, a 20.52 point win over DomOfTheMFYear, and Rome Odunze going for 33.40. You're 10-3 and still somehow making the most waiver moves in the league trying to min-max a team that's already crushing it. Relax, you're fine.
-
-😤 THE "MATHEMATICALLY CURSED" AWARD
+🔮 THE "CURSED BY THE FOOTBALL GODS" AWARD
 Winner: DomOfTheMFYear
--14.0 luck index, worst in the league. Cam Ward threw for 26.10 in his first start for you after you dropped Stafford, and it still wasn't enough in a 20.52 loss to Picken my ass. The universe owes you one, DomOfTheMFYear. It owes you like six, actually.
+
+Your luck index sits at -14.0, dead last in the league, meaning the universe has decided you deserve less than your talent warrants. Cam Ward threw for 26.10 and Christian McCaffrey chipped in 22.30 and you still lost by 20.52. Maybe stop dropping tight ends and start dropping a curse.
+
+😤 THE "UNLUCKIEST SACK OF SHIT" AWARD
+Winner: Puka and rally
+
+-9.1 luck index, 4-9 record, and you still dropped 121.36 points this week in a losing effort to nobody listed as your fault. Christian Watson's 26.30 and Caleb Williams' 21.16 deserved better teammates and a better algorithm.
+
+📉 THE "FREE FALL SPECIAL" AWARD
+Winner: Just take the $50 💸
+
+Lost by 41.96, the ugliest margin of the week, even with Ja'Marr Chase putting up 29.20 all by his lonesome. Everyone else on your roster showed up like they also just wanted the $50 and went home early.
+
+🏆 THE "SHOWING OFF" AWARD
+Winner: Picken my ass
+
+129.22 points behind Rome Odunze's 33.40 and Matthew Golden's 28.60, a receiver duo that combined for more than most teams' entire roster. You're 10-3 with a +2.8 luck index, meaning you're not lucky, you're just good, which is somehow more insufferable.
+
+🧟 THE "WALKING DEAD DIVISION" AWARD
+Winner: MarlBurrow Man
+
+Jordan Love threw for 29.76 and it still wasn't enough in a 20.10 loss. 6-7 on the season with a -1.4 luck index, perfectly mediocre in every conceivable direction, the fantasy equivalent of lukewarm tap water.
+
+🪦 THE "DEAD LAST AND PROUD OF IT" AWARD
+Winner: Tee Time
+
+136.78 points, the second-highest total of the entire week, led by Carnell Tate's 35.70 and Zach Charbonnet's 31.50. And you're still 4-9 with the worst points-for total in the league. Truly an inspirational tale of wasting excellence.
+
+📺 THE "NOBODY ASKED BUT HERE'S YOUR STAT LINE ANYWAY" AWARD
+Winner: Ne-Tuten-yahu
+
+Patrick Mahomes threw for 19.20, your defense matched your receiver's point total at the same number twice, and you still lost by 4.70. Also you added Joe Mixon off waivers like that was going to fix any of this.
 
 ## Matchup Recap
 
@@ -68,8 +79,8 @@ Winner: DomOfTheMFYear
 
 _Both teams top 7 in the league; picked for being the closest projected matchups, highest combined projection as the tiebreaker._
 
-- **Picken my ass** (proj 113.1) vs **za island animals** (proj 109.6) — combined 222.7, projected margin 3.6
-- **Jahmyr-oquai** (proj 126.9) vs **Just take the $50 💸** (proj 97.4) — combined 224.4, projected margin 29.5
+- **Jahmyr-oquai** (proj 117.2) vs **Just take the $50 💸** (proj 110.0) — combined 227.2, projected margin 7.2
+- **Picken my ass** (proj 121.2) vs **za island animals** (proj 110.0) — combined 231.2, projected margin 11.2
 
 ## Closest Games
 
@@ -125,20 +136,20 @@ _10,000 simulations of the last 1 regular-season weeks and the 6-team playoff, b
 
 | Team | Record | Playoffs | Bye | Title | vs. Last Week |
 |---|---|---|---|---|---|
-| **Jahmyr-oquai** | 12-1 | 100% | 100% | 37% | ▲ 3% |
-| **Picken my ass** | 10-3 | 100% | >99% | 32% | ▼ 3% |
-| **Throwsa parks** | 9-4 | 100% | <1% | 14% | ▼ 3% |
-| **Just take the $50 💸** | 8-5 | 100% | <1% | 4% | — |
+| **Picken my ass** | 10-3 | 100% | >99% | 37% | ▲ 1% |
+| **Jahmyr-oquai** | 12-1 | 100% | 100% | 31% | ▼ 3% |
+| **Throwsa parks** | 9-4 | 100% | <1% | 14% | ▼ 2% |
+| **Just take the $50 💸** | 8-5 | 100% | <1% | 6% | ▲ 2% |
 | **MarlBurrow Man** | 6-7 | 97% | <1% | 6% | — |
-| **za island animals** | 5-8 | 38% | <1% | 3% | ▲ 2% |
-| **DomOfTheMFYear** | 5-8 | 33% | <1% | 2% | ▼ 2% |
-| **Purdy Good at Getting Off** | 5-8 | 31% | <1% | 2% | ▲ 2% |
+| **za island animals** | 5-8 | 36% | <1% | 3% | ▲ 1% |
+| **Purdy Good at Getting Off** | 5-8 | 35% | <1% | 3% | ▲ 3% |
+| **DomOfTheMFYear** | 5-8 | 32% | <1% | 2% | ▼ 1% |
 | **Ne-Tuten-yahu** | 5-8 | <1% | <1% | <1% | — |
 | **Balls** | 5-8 | <1% | <1% | <1% | — |
 | **Tee Time** | 4-9 | <1% | <1% | <1% | — |
 | **Puka and rally** | 4-9 | <1% | <1% | <1% | — |
 
-**Biggest mover: Jahmyr-oquai, title odds up 3% since last week.**
+**Biggest mover: Jahmyr-oquai, title odds down 3% since last week.**
 
 ## Luck Index
 
@@ -172,53 +183,22 @@ _Ranks managers by total estimated trade value won across every trade since the 
 
 ## Waiver Wire / Free Agency This Week
 
-**Tuesday, December 1:**
-- **Jahmyr-oquai** (Free Agent Move): added —; dropped Malik Washington (WR - MIA)
-- **Jahmyr-oquai** (Free Agent Move): added —; dropped Mark Andrews (TE - BAL)
-
-**Wednesday, December 2:**
-- **Picken my ass** (Waiver Claim): added Malachi Fields (WR - NYG); dropped Antonio Williams (WR - WAS)
-- **Purdy Good at Getting Off** (Waiver Claim): added Samaje Perine (RB - CIN); dropped Baltimore Ravens (DEF - BAL)
-- **Purdy Good at Getting Off** (Waiver Claim): added Woody Marks (RB - HOU); dropped Tyler Warren (TE - IND)
-- **Jahmyr-oquai** (Waiver Claim): added Devaughn Vele (WR - NO); dropped —
-- **Jahmyr-oquai** (Waiver Claim): added Sam Roush (TE - CHI); dropped —
-- **Jahmyr-oquai** (Waiver Claim): added Drew Stevens (K - WAS); dropped Jason Sanders (K - NYJ)
-- **DomOfTheMFYear** (Waiver Claim): added Cam Ward (QB - TEN); dropped Matthew Stafford (QB - LAR)
-- **Picken my ass** (Waiver Claim): added Green Bay Packers (DEF - GB); dropped Houston Texans (DEF - HOU)
-- **Picken my ass** (Waiver Claim): added Michael Mayer (TE - LV); dropped Mike Gesicki (TE - CIN)
-- **Picken my ass** (Waiver Claim): added Tank Dell (WR - HOU); dropped Ryan Flournoy (WR - DAL)
-- **Throwsa parks** (Free Agent Move): added Buffalo Bills (DEF - BUF); dropped Tre Tucker (WR - LV)
-- **Throwsa parks** (Free Agent Move): added —; dropped New York Jets (DEF - NYJ)
-- **Tee Time** (Free Agent Move): added Sam Darnold (QB - SEA); dropped TreVeyon Henderson (RB - NE)
-- **Picken my ass** (Free Agent Move): added —; dropped Tank Dell (WR - HOU)
-- **Picken my ass** (Free Agent Move): added Brandon Aiyuk (WR - WAS); dropped —
-- **Jahmyr-oquai** (Free Agent Move): added Spencer Shrader (K - IND); dropped —
-- **Balls** (Free Agent Move): added Michael Penix Jr. (QB - ATL); dropped Geno Smith (QB - NYJ)
-- **Jahmyr-oquai** (Free Agent Move): added Elic Ayomanor (WR - TEN); dropped Spencer Shrader (K - IND)
-- **Jahmyr-oquai** (Free Agent Move): added Marvin Harrison Jr. (WR - HOU); dropped Elic Ayomanor (WR - TEN)
-- **Jahmyr-oquai** (Free Agent Move): added Jaylen Wright (RB - MIA); dropped Marvin Harrison Jr. (WR - HOU)
-
-**Thursday, December 3:**
-- **Purdy Good at Getting Off** (Free Agent Move): added Trey Smack (K - GB); dropped Cameron Dicker (K - LAC)
-- **Jahmyr-oquai** (Free Agent Move): added Brandon McManus (K - LAR); dropped Drew Stevens (K - WAS)
-- **Jahmyr-oquai** (Free Agent Move): added Pat Bryant (WR - DEN); dropped Jaylen Wright (RB - MIA)
-
-**Friday, December 4:**
-- **Just take the $50 💸** (Free Agent Move): added Ted Hurst III (WR - TB); dropped Colston Loveland (TE - CHI)
-- **Tee Time** (Free Agent Move): added Sean Tucker (RB - TB); dropped Kenny Gainwell (RB - TB)
-- **Tee Time** (Free Agent Move): added Cincinnati Bengals (DEF - CIN); dropped Jacksonville Jaguars (DEF - JAX)
-- **Puka and rally** (Free Agent Move): added Mike Gesicki (TE - CIN); dropped Dawson Knox (TE - BUF)
-
-**Saturday, December 5:**
-- **Throwsa parks** (Free Agent Move): added Devin Singletary (RB - NYG); dropped —
-
-**Sunday, December 6:**
-- **Throwsa parks** (Free Agent Move): added Drew Stevens (K - WAS); dropped Cairo Santos (K - CHI)
-
 **Tuesday, December 8:**
 - **Jahmyr-oquai** (Free Agent Move): added —; dropped Sam Roush (TE - CHI)
 - **Jahmyr-oquai** (Free Agent Move): added —; dropped Josh Cameron (WR - JAX)
 - **DomOfTheMFYear** (Free Agent Move): added —; dropped Chig Okonkwo (TE - WAS)
+
+**Wednesday, December 9:**
+- **Purdy Good at Getting Off** (Waiver Claim): added Tre Tucker (WR - LV); dropped Xavier Worthy (WR - KC)
+- **Ne-Tuten-yahu** (Waiver Claim): added Joe Mixon (RB - SEA); dropped —
+- **Tee Time** (Waiver Claim): added Matt Gay (K - LV); dropped Brandon Aubrey (K - DAL)
+- **Tee Time** (Waiver Claim): added Audric Estime (RB - NO); dropped Sean Tucker (RB - TB)
+- **Balls** (Waiver Claim): added Geno Smith (QB - NYJ); dropped Michael Penix Jr. (QB - ATL)
+- **Jahmyr-oquai** (Waiver Claim): added Marvin Harrison Jr. (WR - HOU); dropped Konata Mumpfield (WR - LAR)
+- **Jahmyr-oquai** (Waiver Claim): added Sione Vaki (RB - DET); dropped —
+- **Picken my ass** (Waiver Claim): added Elic Ayomanor (WR - TEN); dropped Malachi Fields (WR - NYG)
+- **Jahmyr-oquai** (Waiver Claim): added Spencer Shrader (K - IND); dropped Brandon McManus (K - LAR)
+- **Picken my ass** (Waiver Claim): added Chicago Bears (DEF - CHI); dropped Green Bay Packers (DEF - GB)
 
 
 ## Top 5 Highest-Value Waiver Pickups
