@@ -89,9 +89,11 @@ commissioner.
 
 ## Through the season
 
-- **Titles:** the regular-season issues say "Week N". The playoff issues say
-  "Playoffs", "Semifinals" or "Finals", worked out from each league's playoff
-  settings on Sleeper.
+- **Titles:** regular-season issues say "Week N". Around the playoffs, each
+  issue is named for the round coming up next: the issue before the first
+  playoff week says "Playoffs", then "Semifinals" and "Finals". The issue
+  recapping the title game says "Championship". The rounds come from each
+  league's playoff settings on Sleeper.
 - **Offseason pause:** once a league's championship week has been recapped,
   that league's newsletter and commissioner reminder stop going out. They stay
   paused through the NFL postseason and the offseason, then start again on
