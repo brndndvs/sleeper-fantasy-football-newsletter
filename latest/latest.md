@@ -14,45 +14,45 @@ It looks like next year I will have to go full dictator. You can blame this on y
 
 ## 🏆 Week 13 Awards
 
-🥇 THE "WHY EVEN SHOW UP" AWARD
-Winner: Roger Goodell
-88.34 points, lost by 42.18. Christian Watson and James Cook III combined for barely half what Tpotts42 needed to turn this into a mercy killing. You're 10-3 and still playing like you forgot the league commissioner shares your name but not your luck.
-
-🍆 THE "BIGGEST DRAFT BONER" AWARD
-Winner: Balls
-170.56 points, led by Justin Jefferson's absurd 40.90 and Zach Charbonnet's 26.50. You beat the field so hard your own luck index is only +1.8 because the algorithm can't even pretend this is competitive anymore. Somebody check if the rest of the league is playing a different sport.
-
-🗑️ THE "CLOSEST THING TO A PULSE" AWARD
-Winner: A FOOTBALL TEAM
-8.50-point win, 96.32-87.82, the tightest sweat of the week. Jonah Coleman and Rhamondre Stevenson combined for under 32 points and that was still enough. 12-1 and still winning like you're scared of your own lead.
-
-🎯 THE "SOMEHOW STILL ALIVE" AWARD
-Winner: KC
-126.10 points, 10.80-margin win, powered by Cam Ward's 26.10 and Matthew Golden's 25.60. You're 8-5 with the second-worst points-for in the league among winners but you keep finding ways to scratch out a W. Analytics hate you and you don't care.
-
-📉 THE "UNLUCKIEST SOB OF THE WEEK" AWARD
-Winner: 12 DAY WAR VET
-Luck index of -11.2, the worst in the entire league, despite an 8-5 record that should honestly be a death sentence by now. You dropped Kimani Vidal for Audric Estime like that was going to fix the universe's vendetta against you. Bucky Irving's 20.80 wasn't nearly enough cosmic apology.
-
-🔮 THE "TOO GOOD FOR YOUR OWN RECORD" AWARD
-Winner: A FOOTBALL TEAM
-+23.7 luck index, a full two touchdowns better than the next luckiest team. 12-1 with an all-play record of 116-53 that says you're good, but a luck number that says the universe is also personally lubing your path to the finals.
-
-🏆 THE "SHOWING OFF" AWARD
-Winner: Simply Touchdowns
-Ja'Marr Chase dropped 29.20 points on the week and it still wasn't enough, losing to KC by 10.80. Drake London added another 22.80 for good measure. 115.30 points and a loss is just rude at this point.
-
-💺 THE "QUIETLY GREAT" AWARD
-Winner: Talking Tua Teenager
-Rome Odunze's 29.90 and Christian McCaffrey's 24.80 carried you to 116.52, second-best score of the week that nobody's talking about because you're not in anyone's marquee matchup. 9-4 and allergic to the spotlight.
-
-🧻 THE "DESPERATE MEASURES" AWARD
+🥇 THE "WORLD STAR" AWARD
 Winner: Tpotts42
-You won by 42.18 and still decided your roster needed emergency surgery, cutting Michael Pittman Jr. for Kayshon Boutte and benching Evan McPherson for Jake Bates. Nothing says "confidence" like gutting your bench the same week you demolish someone by two touchdowns and change.
+Roger Goodell walked in thinking he still runs this league and got smacked for 130.52 to his 88.34. A 42.18-point margin isn't a win, it's a league office press conference where they announce discipline. Tetairoa McMillan and Kenneth Walker III did the actual commissioner's job for once.
 
-🩻 THE "BARELY LIMPING TO THE TOP" AWARD
+🍆 THE "BIGGEST DRAFT BONER... WEEKLY EDITION" AWARD
+Winner: Balls
+170.56 points and nobody on the schedule to even make it a fair fight this week. Justin Jefferson dropped 40.90 points by himself like he personally owed you money, then Zach Charbonnet tacked on 26.50 just to twist the knife. At 11-2 with a +1.8 luck index, you're not winning, you're just better than everyone, which is somehow more annoying.
+
+🗑️ THE "NAIL-BITER NOBODY WANTED" AWARD
+Winner: A FOOTBALL TEAM
+Winning by 8.50 at 96.32-87.82 isn't a statement, it's a coin flip that landed on your face. Jonah Coleman's 16.30 was your best starter, which tells you everything about how ugly this one was. You're 12-1 and somehow your own luck index of +23.7 says the fantasy gods are personally carrying you to the finish line.
+
+🎯 THE "CLOSEST SHAVE" AWARD
+Winner: KC
+126.10 to 115.30, a 10.80 margin that felt a lot closer with Ja'Marr Chase putting up 29.20 against you. Cam Ward's 26.10 bailed you out just enough, and at -1.2 luck you're basically breaking even with the universe. 8-5 never felt so much like survival.
+
+💀 THE "UNLUCKIEST MOTHERFUCKER ALIVE" AWARD
+Winner: 12 DAY WAR VET
+A -11.2 luck index is the worst in the entire league, which means the schedule-makers personally hate you. 8-5 with 1723.12 points for is a damn fine haul to only have five losses attached to it. Bucky Irving went off for 20.80 and it still wasn't enough to fix a season this cursed.
+
+📉 THE "SO CLOSE, SO IRRELEVANT" AWARD
 Winner: Roger Goodell
-Despite the 42.18-point faceplant this week, you're still sitting at 10-3 with a brutal -7.1 luck score, proof that your season has been held together with duct tape and prior wins. Eventually the math catches up to everybody.
+10-3 with a league-leading-adjacent 1938.24 PF and somehow the -7.1 luck index says you've been getting robbed all year. Then this week you eat a 42.18-point beatdown with Christian Watson's 20.30 as your best effort. The commissioner's name on your team was supposed to be ironic, not prophetic.
+
+🎰 THE "LIVING ON THE EDGE" AWARD
+Winner: Simply Touchdowns
+Ja'Marr Chase went nuclear for 29.20 and Drake London chipped in 22.80, and you still lost by 10.80. A +3.6 luck score means the universe still likes you more than your own team performed this week. 9-4 is a fine record to be mediocre inside of.
+
+🧠 THE "SMARTEST GUY IN THE ROOM (THIS WEEK)" AWARD
+Winner: Talking Tua Teenager
+Rome Odunze went off for 29.90 and Christian McCaffrey added 24.80, good for 116.52 total. 9-4 overall with a -3.0 luck index means you're actually earning this the hard way. Bo Nix chipping in 22.42 from the QB slot is the definition of a team that's figured it out.
+
+🔧 THE "WAIVER WIRE HERO" AWARD
+Winner: Tpotts42
+Dropping Michael Pittman Jr. for Kayshon Boutte and swapping Evan McPherson for Jake Bates in the same week is either genius or a cry for help, and honestly after a 130.52-point outing who's going to question it. You're clearly out here speed-running roster Jenga and it's working.
+
+🏴 THE "SHIP IT, LITERALLY" AWARD
+Winner: 12 DAY WAR VET
+Swapping Kimani Vidal for Audric Estime while sitting on the league's worst luck index is the fantasy equivalent of rearranging deck chairs. Will Reichard kicked his way to 13.00 points like he knew the rest of the roster needed the help. Keep tinkering, maybe the RB room stops hating you eventually.
 
 ## Matchup Recap
 
