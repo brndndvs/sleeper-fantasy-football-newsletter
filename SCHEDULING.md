@@ -24,8 +24,8 @@ sent twice:
 
 - A newsletter is skipped if that week was already sent. This is tracked in
   `latest/.last_sent.json` and `latest-redraft/.last_sent.json`.
-- A commissioner reminder is skipped if one already went out in the last 12
-  hours.
+- A commissioner reminder is skipped if one was already emailed in the last 6
+  days, so a late GitHub run can't send a second one that week.
 - Runs of the same workflow wait in line instead of overlapping.
 
 Keep the two newsletters at least 10 minutes apart. Both save their output to
