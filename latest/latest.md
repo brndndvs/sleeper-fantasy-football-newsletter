@@ -1,45 +1,51 @@
 ![Floridian Dynasty Football Association LLC logo](https://github.com/user-attachments/assets/d9830c50-3fc5-4241-9d2d-5e0029eb343d)
 
-# Floridian Dynasty Football Association LLC — Playoffs — Week 14 — December 15, 2026 Newsletter
+# Floridian Dynasty Football Association LLC — Playoffs — Week 14 — December 16, 2026 Newsletter
 _2026 Season_
 
 ## Commissioner's Notes
+
+_Nothing new was submitted this week — this note carries over from Tuesday, December 15._
 
 New league rules come out later today. Stay tuned for finalized draft order etc.
 
 ## 🏆 Week 14 Awards
 
-🏆 THE "I DIDN'T NEED THIS GAME ANYWAY" AWARD
-Winner: Simply Touchdowns
-You beat Roger Goodell by 0.78 points, which is the margin of error on a bathroom scale, not a football game. Drake London and Amon-Ra combined for 51.8 and you still needed Josh Jacobs' measly 18.10 to limp across the finish line. Congrats on the nail-biter, you absolute coward.
-
-💔 THE "COMMISSIONER OF PAIN" AWARD
+🥇 THE "HEARTBREAK HOTEL" AWARD
 Winner: Roger Goodell
-You scored 151.68 points, which in literally any other matchup this week wins going away, and you still lost. Your luck index sits at -12.1, the worst in the entire league, and now you get to walk around with a name that's a punchline for bad beats twice over.
+You put up 151.68 and still lost. Your all-play record is a monstrous 152-30, the best in the entire league, and your luck index is a league-worst -12.1. You are statistically the best unluckiest motherfucker in this entire association and it cost you 0.78 points. Commissioner curse is real, bitch.
 
-🎯 THE "CLOSE BUT NO CIGAR, TWICE" AWARD
+🍆 THE "SO CLOSE YET SO FAR" AWARD
+Winner: Simply Touchdowns
+152.46 to 151.68. Less than one point. Drake London and Amon-Ra combined for 51.80 and you needed every single decimal of it. Congrats on the nail-biter, your heart rate probably still hasn't recovered.
+
+🗑️ THE "MARGIN OF ERROR" AWARD
 Winner: A FOOTBALL TEAM
-You beat Balls by 4.48 and somehow that's the SECOND closest game of the week. At 13-1 you're running away with the league, and your luck index of +24.7 says the football gods are basically your sugar daddy at this point. Jonathan Taylor's 23.50 carried you and you still only won by a field goal's worth of margin. Greedy.
+4.48 points separated you from Balls, and somehow that's your big signature win while sitting at 13-1. Jonathan Taylor's 23.50 carried you like he always does, meanwhile Ka'imi Fairbairn chipped in a whole 15 points because your kicker apparently needed to eat this week too.
 
-🃏 THE "JORDAN LOVE CAN'T SAVE YOU" AWARD
-Winner: Balls
-Jordan Love drops 29.28 points on your roster and you still lose by 4.48. That's like winning the lottery and getting hit by the ticket truck on the way home. You're 11-3 overall, which means this loss barely matters, but it's still objectively hilarious.
+🏆 THE "ABSOLUTELY UNSTOPPABLE LUCK DRAGON" AWARD
+Winner: A FOOTBALL TEAM
+13-1 with a +24.7 luck index, the highest in the league by a mile. Your all-play record is 124-58, which means you're good, but that luck number means the schedule gods are also personally lubing your path to the championship. Enjoy the ride while the universe pretends not to notice.
 
-🚀 THE "SHOWING THE FUCK OFF" AWARD
+💀 THE "STAT SHEET MASSACRE" AWARD
 Winner: Talking Tua Teenager
-Jaxon Smith-Njigba went for 42.10 and Jameson Williams added 31.50 for a combined 73.6 points from two receivers. Your team total of 171.08 was the highest of anyone this week and nobody even got to see it in a marquee matchup. Absolute overkill, like bringing a bazooka to a knife fight nobody invited you to.
+171.08 points and you didn't even play this week's closest games — you just sat there flexing. Jaxon Smith-Njigba dropped 42.10 and Jameson Williams added 31.50, meaning two of your receivers alone outscored Balls' entire roster. Disgusting. Borderline illegal.
 
-📉 THE "WORST SEAT WITH THE BEST RECORD" AWARD
+🔥 THE "ONE-MAN WRECKING CREW" AWARD
 Winner: Tpotts42
-Chuba Hubbard went nuclear for 39.50 points and your team put up 157.74, yet your luck index is sitting at -1.6. You also dropped Michael Pittman Jr. this week like he owed you money. Hope Kayshon Boutte and a new kicker fix whatever's broken, because the universe clearly isn't on your side.
+Chuba Hubbard went off for 39.50 points, the second-highest individual score in the whole league this week, and carried your 157.74 like he owed you money. Jared Goff and Travis Kelce just stood there clapping.
 
-🛒 THE "DESPERATE TIMES" AWARD
-Winner: KC
-You dropped a kicker to add a wide receiver, which is the fantasy equivalent of trading your umbrella for a slightly different umbrella. You're 9-5 with 1616.22 points for, the lowest scoring total of any team with a winning record, and Matthew Golden's 25.40 was your best thing going. Bold moves for a team that's quietly just fine.
+🎯 THE "LOSER WITH A SILVER LINING" AWARD
+Winner: Balls
+You dropped 116.08 and still lost by 4.48, which stings, but Jordan Love threw up the single highest QB score of the week at 29.28. You're 11-3 with a brutal -2.2 luck index, so clearly the fantasy gods are just bored of watching you win.
 
-🪦 THE "BOTTOM OF THE STANDINGS, BOTTOM OF THE BOX SCORE" AWARD
+📉 THE "FLOOR IS LAVA" AWARD
 Winner: 12 DAY WAR VET
-You scored 92.34 points this week, dead last by a mile, led by Jalen Coker's 17.00. You also dropped Kimani Vidal for Audric Estime, a shakeup that will not, in fact, save this season. Your luck index of -6.0 confirms the football gods also think you're mediocre, not just unlucky.
+92.34 points. That's the lowest total on the board this week, carried by Jalen Coker's heroic 17.00 and your defense somehow outscoring two of your actual skill players. You're 9-5 and still have a -6.0 luck index, which means even your floor had a floor.
+
+🧮 THE "MEDIOCRITY, BUT MAKE IT EXPENSIVE" AWARD
+Winner: KC
+129.94 points, a +1.1 luck index, and a 9-5 record that screams "fine, I guess." Matthew Golden's 25.40 was the best thing you had going, and Cam Ward's 21.54 was the second best thing, and neither of those sentences should make anyone feel good.
 
 ## Matchup Recap
 
@@ -75,7 +81,7 @@ You scored 92.34 points this week, dead last by a mile, led by Jalen Coker's 17.
 
 _Both teams top 7 in the league; picked for being the closest projected matchups, highest combined projection as the tiebreaker._
 
-- **Roger Goodell** (proj 149.6) vs **Talking Tua Teenager** (proj 135.3) — combined 284.8, projected margin 14.3
+- **Roger Goodell** (proj 146.8) vs **Talking Tua Teenager** (proj 137.7) — combined 284.5, projected margin 9.1
 
 ## Closest Games
 
@@ -185,42 +191,7 @@ _Ranks managers by total estimated trade value won across every trade since the 
 
 ## Waiver Wire / Free Agency This Week
 
-**Wednesday, December 9:**
-- **Boynton Beach Blue Balls** (Waiver Claim ($1 FAAB)): added Tommy DeVito (QB - NE); dropped Spencer Rattler (QB - NO)
-- **Tpotts42** (Waiver Claim): added Kayshon Boutte (WR - HOU); dropped Michael Pittman Jr. (WR - PIT)
-- **Boynton Beach Blue Balls** (Waiver Claim): added Ko Kieft (TE - TB); dropped Sam Roush (TE - CHI)
-- **Tpotts42** (Waiver Claim): added Jake Bates (K - DET); dropped Evan McPherson (K - CIN)
-- **12 DAY WAR VET** (Waiver Claim ($50 FAAB)): added Audric Estime (RB - NO); dropped Kimani Vidal (RB - LAC)
-- **BlowPaterno** (Waiver Claim ($4 FAAB)): added Max Hurleman (WR - PIT); dropped Jahan Dotson (WR - ATL)
-- **KC** (Free Agent Move): added Xavier Restrepo (WR - TEN); dropped Chase McLaughlin (K - TB)
-
-**Thursday, December 10:**
-- **andrewburkhardt1** (Free Agent Move): added —; dropped Barion Brown (WR - NO)
-- **andrewburkhardt1** (Free Agent Move): added —; dropped Chad Ryland (K - ARI)
-- **andrewburkhardt1** (Free Agent Move): added Daniel Carlson (K - MIA); dropped —
-
-**Sunday, December 13:**
-- **Boynton Beach Blue Balls** (Free Agent Move): added Jaden Bradley (WR - WAS); dropped Bryce Lance (WR - NO)
-- **BlowPaterno** (Free Agent Move): added Gage Larvadain (WR - BAL); dropped DeAndre Carter (WR - DET)
-- **BlowPaterno** (Free Agent Move): added Jameis Winston (QB - NYG); dropped Mason Rudolph (QB - PIT)
-- **CeDeez big ones** (Free Agent Move): added Devontez Walker (WR - BAL); dropped Skyy Moore (WR - GB)
-- **CeDeez big ones** (Free Agent Move): added Savion Williams (WR - GB); dropped KaVontae Turpin (WR - DAL)
-- **CeDeez big ones** (Free Agent Move): added Josh Williams (RB - TB); dropped Ameer Abdullah (RB - JAX)
-- **BlowPaterno** (Free Agent Move): added —; dropped Jameis Winston (QB - NYG)
-- **CeDeez big ones** (Free Agent Move): added Derius Davis (WR - LAC); dropped Devontez Walker (WR - BAL)
-- **CeDeez big ones** (Free Agent Move): added Jalen Reagor (WR - MIA); dropped Chimere Dike (WR - TEN)
-- **CeDeez big ones** (Free Agent Move): added Thomas Fidone II (TE - NYG); dropped Hunter Luepke (FB - DAL)
-- **CeDeez big ones** (Free Agent Move): added Andrew Armstrong (WR - KC); dropped Savion Williams (WR - GB)
-- **andrewburkhardt1** (Free Agent Move): added Miami Dolphins (DEF - MIA); dropped New Orleans Saints (DEF - NO)
-- **CeDeez big ones** (Free Agent Move): added Spencer Rattler (QB - NO); dropped Geno Smith (QB - NYJ)
-- **andrewburkhardt1** (Free Agent Move): added Max Klare (TE - LAR); dropped —
-- **CeDeez big ones** (Free Agent Move): added Ronnie Rivers (RB - LAR); dropped Kyle Juszczyk (FB - SF)
-- **BlowPaterno** (Free Agent Move): added Kene Nwangwu (RB - NYJ); dropped Isaiah Bond (WR - CLE)
-- **andrewburkhardt1** (Free Agent Move): added Dylan Laube (RB - LV); dropped Max Klare (TE - LAR)
-
-**Monday, December 14:**
-- **The Aubrey Express ** (Free Agent Move): added Michael Pittman Jr. (WR - PIT); dropped Nate Boerkircher (TE - JAX)
-
+_No waiver or free agent moves this week._
 
 ## 🔮 Dynasty Outlook
 
