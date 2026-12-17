@@ -1826,6 +1826,7 @@ class NewsletterData:
     show_waiver_pickups: bool = True
     show_draft_value_tracker: bool = True
     championship_odds: Optional[dict] = None
+    rulebook_url: Optional[str] = None
     dynasty_outlook: Optional[dict] = None
     playoff_round: Optional[str] = None
 
@@ -1876,6 +1877,7 @@ def build_newsletter_data(
     league_type: str = "dynasty",
     commissioner_notes_csv_url: Optional[str] = COMMISSIONER_NOTES_CSV_URL,
     league_logo_url: Optional[str] = None,
+    rulebook_url: Optional[str] = None,
     weekly_awards_api_key: Optional[str] = None,
     weekly_awards_model: str = DEFAULT_AWARDS_MODEL,
     weekly_awards_exclude_teams: Optional[list[str]] = None,
@@ -2049,6 +2051,7 @@ def build_newsletter_data(
         commissioner_notes=commissioner_notes,
         commissioner_avatar_url=commissioner_avatar_url,
         league_logo_url=league_logo_url,
+        rulebook_url=rulebook_url,
         top_waiver_pickups=top_waiver_pickups,
         games_started=games_started,
         weekly_awards=weekly_awards,
@@ -2185,6 +2188,8 @@ def render_markdown(data: NewsletterData) -> str:
         lines.append(f"![{data.league_name} logo]({data.league_logo_url})\n")
     lines.append(f"# {data.title} Newsletter")
     lines.append(f"_{data.season} Season_\n")
+    if data.rulebook_url:
+        lines.append(f"📘 [League Rulebook]({data.rulebook_url})\n")
 
     if data.commissioner_notes:
         lines.append("## Commissioner's Notes\n")
@@ -2563,6 +2568,11 @@ table.trades td { word-wrap: break-word; overflow-wrap: break-word; }
         parts.append(f'<img class="league-logo" src="{e(data.league_logo_url)}" alt="{e(data.league_name)} logo">')
     parts.append(f"<h1>{e(data.title)} Newsletter</h1>")
     parts.append(f"<p class='subtitle'>{e(data.season)} Season</p>")
+    if data.rulebook_url:
+        parts.append(
+            f"<p class='rulebook' style='text-align:center;margin:0 0 1.5rem'>"
+            f"📘 <a href=\"{e(data.rulebook_url)}\">League Rulebook</a></p>"
+        )
 
     if data.commissioner_notes:
         commish_logo = _team_logo_html(data.commissioner_avatar_url, size_px=28)
@@ -2943,6 +2953,9 @@ def render_sms_summary(data: NewsletterData) -> str:
         leader = data.standings[0]
         lines.append(f"First place: {leader.team_name} ({leader.record})")
 
+    if data.rulebook_url:
+        lines.append(f"Rulebook: {data.rulebook_url}")
+
     return "\n".join(lines)
 
 
@@ -3242,6 +3255,11 @@ def main(argv: Optional[list[str]] = None) -> int:
         help="Image URL to display at the top of the newsletter (default: none)",
     )
     parser.add_argument(
+        "--rulebook-url",
+        default=None,
+        help="Link to the league rulebook, shown under the title (default: none)",
+    )
+    parser.add_argument(
         "--weekly-awards",
         action="store_true",
         help=(
@@ -3330,6 +3348,7 @@ def main(argv: Optional[list[str]] = None) -> int:
             league_type=args.league_type,
             commissioner_notes_csv_url=args.commissioner_notes_csv_url,
             league_logo_url=args.league_logo_url,
+            rulebook_url=args.rulebook_url,
             weekly_awards_api_key=weekly_awards_api_key,
             weekly_awards_model=args.awards_model,
             weekly_awards_exclude_teams=(

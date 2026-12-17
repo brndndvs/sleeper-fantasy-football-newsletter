@@ -307,6 +307,9 @@ python newsletter.py --lookback-days 14
 # Show a logo image at the top of the newsletter
 python newsletter.py --league-logo-url https://example.com/logo.png
 
+# Link the league rulebook under the title
+python newsletter.py --rulebook-url https://example.com/rulebook.pdf
+
 # Generate a comedic "Week N Awards" section via the Claude API
 ANTHROPIC_API_KEY=sk-ant-... python newsletter.py --weekly-awards
 
