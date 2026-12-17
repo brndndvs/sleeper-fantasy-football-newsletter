@@ -82,6 +82,7 @@ jobs:
           fi
           python newsletter.py $WEEK_ARG $SEND_ARGS $FORCE_ARG \
             --league-logo-url "https://github.com/user-attachments/assets/d9830c50-3fc5-4241-9d2d-5e0029eb343d" \
+            --rulebook-url "https://drive.google.com/file/d/1fJ9xnqd2pcwTQGLVCH9p12WRJD5cdOyK/view?usp=drivesdk" \
             --weekly-awards \
             --awards-exclude-teams "BlowPaterno,Boynton Beach Blue Balls,Larkinsjacob,andrewburkhardt1,The Aubrey Express,CeDeez big ones,Chud Team" \
             --hide-waiver-pickups \
