@@ -2570,7 +2570,7 @@ table.trades td { word-wrap: break-word; overflow-wrap: break-word; }
     parts.append(f"<p class='subtitle'>{e(data.season)} Season</p>")
     if data.rulebook_url:
         parts.append(
-            f"<p class='rulebook' style='text-align:center;margin:0 0 1.5rem'>"
+            f"<p class='rulebook' style='margin:0 0 1.5rem'>"
             f"📘 <a href=\"{e(data.rulebook_url)}\">League Rulebook</a></p>"
         )
 
