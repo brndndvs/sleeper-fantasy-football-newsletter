@@ -9,49 +9,65 @@ Playoff time
 
 ## 🏆 Week 15 Awards
 
-🥇 THE "WHY EVEN PLAY THE GAMES" AWARD
+🥇 THE "WE DON'T NEED YOU" AWARD
 Winner: Jahmyr-oquai
-A bye week and you still put up 168.04, more than three teams managed while actually playing. 13-1, two-grand in points for, and a luck index of +23.2, which is just the algorithm's polite way of saying "yeah we know, you're busted." Jahmyr Gibbs went for 36.70 without you lifting a finger. Disgusting.
+
+You sat the bye week out and still put up 168.04 points, which is more than half the league managed while actually playing. 13-1 with a league-best +23.2 luck score means the fantasy gods aren't just on your side, they're mowing your lawn and tucking you in at night. Josh Allen dropped 32.54 and Jahmyr Gibbs went for 36.70 and it still somehow felt like a formality.
 
 🍆 THE "BIGGEST DRAFT BONER" AWARD
 Winner: DomOfTheMFYear
-Bryce Young drops 36.50, McCaffrey adds 32.70 on top, you score 161.60, the best number of the week, and you're STILL 6-8 with a -15.3 luck rating, the worst in the league. You're out here winning the stat sheet and losing your soul.
 
-🗑️ THE "CONGRATS ON NOTHING" AWARD
-Winner: Picken my ass
-136.14 on a bye week while sitting at 11-3 with 2041.90 points for. You could skip the rest of the season and probably still make the podium. Meanwhile you dropped a kicker and a tight end this week like either decision required an ounce of thought.
+161.60 points, Bryce Young throwing for 36.50, Christian McCaffrey adding 32.70 on top — that's a murderer's row of a lineup for a team sitting at 6-8. You also own the worst luck index in the entire league at -15.3, which means the football gods have personally blacklisted you. Keep balling out for nothing, champ.
 
-💸 THE "FIFTY DOLLAR FOLD" AWARD
-Winner: Just take the $50 💸
-Ja'Marr Chase goes for 28.60 and James Cook adds 17.50 and it still wasn't close, 97.50 points and a 35.28-point L to MarlBurrow Man. You're 8-6 with the third-best luck index in the league at +10.5, so the universe is carrying you and you're still fumbling the bag.
-
-🩸 THE "DEATH BY A THOUSAND BENGALS" AWARD
-Winner: Ne-Tuten-yahu
-82.76 points, a 75.38-point beatdown courtesy of Balls, and your three best starters were a trio of running backs who combined for 51.70 and still weren't enough. You also added Sean Tucker this week specifically so he could drop 21.30 and still lose by 75. Bold strategy.
-
-🏆 THE "NARROWEST ESCAPE" AWARD
-Winner: Purdy Good at Getting Off
-Tetairoa McMillan drags you to a 124.18-115.84 win over za island animals, an 8.34-point margin that was basically decided by one man's 39.60-point monster game. Everyone else on your roster showed up to watch. You're still 5-9, so enjoy the one bright spot.
-
-🦴 THE "GOOD STATS, BAD TEAM" AWARD
-Winner: za island animals
-Bo Nix drops 27.04, your defense somehow puts up 19.00 points, Justin Jefferson chips in 15.40, and you still lose by 8.34. 5-9 on the year with a -12.2 luck score. The box score lies to you every single week.
-
-🧟 THE "ZOMBIE FRANCHISE" AWARD
-Winner: Tee Time
-74.84 points on a bye week. Your three best players were Tee Higgins, Sam Darnold, and a kicker. A KICKER, at 13.60, was your third-best source of offense. 5-9 with a +0.6 luck rating means the fantasy gods looked at this roster and simply shrugged.
-
-🎯 THE "ALMOST THERE, STILL LAST" AWARD
+🗑️ THE "BIGGEST TRASH BAG" AWARD
 Winner: Puka and rally
-Caleb Williams torches the week for 38.04, the second-highest individual score of anyone, and you still finished with a bye-week 118.94 while sitting dead last at 4-10 with a -10.2 luck index. Ashton Jeanty's 20.50 wasn't enough either. The QB can't do it alone, champ.
 
-🔥 THE "SOMEONE GOT COOKED" AWARD
-Winner: Throwsa parks
-Blake Corum and Tony Pollard combine for 51.20 points and you STILL drop a 47.82-point stinker to DomOfTheMFYear, 113.78 to 161.60. You're 10-4 with a strong +13.2 luck score, so apparently the schedule's been doing your job for you all season — this week it clocked out.
+Caleb Williams went off for a league-second-best 38.04 points and you still only scraped together 118.94 as a team total, and you're 4-10 anyway. Your -10.2 luck index says even when you win, it's a miracle. Enjoy the bye, go think about your life choices.
 
-⚖️ THE "CLEAN KILL" AWARD
+😭 THE "CLOSEST THEY'LL EVER GET TO A HUG" AWARD
+Winner: Purdy Good at Getting Off
+
+8.34 points. That's the margin you beat za island animals by, and it's the closest game of the entire week. Tetairoa McMillan dragging you to 39.60 points — the single highest individual score in the league — is the only reason you're not writing a different kind of award speech right now.
+
+💀 THE "MERCY RULE DOESN'T EXIST HERE" AWARD
 Winner: Balls
-75.38-point demolition of Ne-Tuten-yahu, the single most lopsided result of the week, powered by Kenneth Walker's 30.30. Funny part is you're still 5-9 on the season with a -4.3 luck rating, so this was less a statement win and more a hostage situation that went your way for once.
+
+82.76. That's what you hung on Ne-Tuten-yahu, and the margin was a brutal 75.38 points. Kenneth Walker III led you with 30.30 and it still felt like showing up to a gunfight with a pool noodle. Enjoy the 5-9 record, it suits the vibe.
+
+🤡 THE "NICE STATS, SHAME ABOUT THE SEASON" AWARD
+Winner: Throwsa parks
+
+10-4, second-best record in the league, +13.2 luck, and you still got run over 161.60 to 113.78 by DomOfTheMFYear this week. Blake Corum's 28.40 wasn't close to enough. You also dropped a kicker for another kicker like it was a real transaction. Priorities.
+
+🎯 THE "CHASE THE MONEY, LOSE THE GAME" AWARD
+Winner: Just take the $50 💸
+
+Ja'Marr Chase dropped 28.60 for you and you still lost by 35.28 to MarlBurrow Man, finishing with 97.50. At least your luck index says +10.5, so the universe feels bad about this one even if your lineup doesn't deserve the sympathy.
+
+🧟 THE "WALKING DEAD BUT STILL BREATHING" AWARD
+Winner: Ne-Tuten-yahu
+
+82.76 points and a 75.38-point beatdown courtesy of Balls. Sean Tucker's 21.30 was your best player, which says everything. Somehow you're still 6-8 with a positive luck index of +5.3, so the standings are lying to everyone about how bad this actually looked.
+
+🏝️ THE "ISLAND OF MISFIT TOYS" AWARD
+Winner: za island animals
+
+115.84 points, an 8.34-point heartbreaker loss, and a -12.2 luck score to top it off. Bo Nix's 27.04 and Justin Jefferson's 15.40 weren't nothing, but nothing is still what you've got to show for it at 5-9.
+
+⛳ THE "PLAYING THROUGH" AWARD
+Winner: Tee Time
+
+74.84 points on a bye week is the kind of number that makes you wonder if you even need to show up when the games actually count. Tee Higgins led the non-effort with 18.60. A +0.6 luck index means even the universe shrugged at this one.
+
+🍀 THE "DON'T LOOK TOO CLOSELY" AWARD
+Winner: Picken my ass
+
+11-3 on the season and a bye-week 136.14 behind Chuba Hubbard's 30.50, but your luck index is a modest +4.6 compared to the absurd heights some teams are hitting. You also dropped a kicker, then dropped a tight end, then dropped a defense — a full roster teardown mid-playoff-push. Confidence inspiring.
+
+🎸 THE "ONE-MAN BAND" AWARD
+Winner: MarlBurrow Man
+
+132.78 points powered by Cam Skattebo's 24.70 and a quiet 16.18 from your own namesake Joe Burrow, good for a 35.28-point win over Just take the $50 💸. A -4.4 luck index says the stats think you're better than 6-8, but the stats also don't have to live with your playoff odds.
 
 ## Matchup Recap
 
