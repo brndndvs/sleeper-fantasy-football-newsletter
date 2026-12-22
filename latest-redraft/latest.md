@@ -1,105 +1,86 @@
 ![Diddy Party  logo](https://github.com/user-attachments/assets/64f64aba-8f36-4fdf-be8a-33c77fe2bcc6)
 
-# Diddy Party  — Playoffs — Week 14 — December 16, 2026 Newsletter
+# Diddy Party  — Semifinals — Week 15 — December 22, 2026 Newsletter
 _2026 Season_
 
 ## Commissioner's Notes
 
-_Nothing new was submitted this week — this note carries over from Monday, December 14._
+Playoff time
 
-Playoffs here we come, cannot believe this is how things played out
+## 🏆 Week 15 Awards
 
-## 🏆 Week 14 Awards
-
-🥇 THE "KICKING A CORPSE FOR SPORT" AWARD
-Winner: Tee Time
-
-76.64 points. That's the number Tee Time put up against the dead corpse known as Balls, and it was still enough to win by 75.72. Sam Darnold threw for 29.36, Carnell Tate caught for 26.20, and Travis Kelce chipped in 25.50, and none of it even mattered because the other side quit breathing weeks ago. Congrats on the free win, truly a masterclass in showing up.
-
-🩸 THE "WALKING CRIME SCENE" AWARD
-Winner: Balls
-
-76.64 points. Isaiah Likely led you with 16.10. Your second best starter was Geno Smith at 13.44. You are 5-9 with a -1.3 luck score, which means you didn't even get unlucky, you just genuinely suck right now. Someone check if "Balls" is still a medically accurate name for this roster.
-
-🎯 THE "FINE MARGINS, FINER PAIN" AWARD
-Winner: Ne-Tuten-yahu
-
-You beat MarlBurrow Man 117.22 to 105.38, a measly 11.84-point margin, the tightest game of the week. Jacory Croskey-Merritt led you with 19.90 points, which tells you everything about how ugly this win was. A win's a win, but this one smelled like desperation and regret.
-
-💀 THE "SO CLOSE, SO PATHETIC" AWARD
-Winner: MarlBurrow Man
-
-Jordan Love threw for 29.28, the Seahawks D put up 20.00, and you still lost by 11.84. You're 6-8 with a -3.2 luck score, which means the universe isn't even conspiring against you, you're just mediocre on your own merits. Rough.
-
-🍆 THE "BIGGEST DRAFT BONER FOLLOW-THROUGH" AWARD
+🥇 THE "WHY EVEN PLAY THE GAMES" AWARD
 Winner: Jahmyr-oquai
+A bye week and you still put up 168.04, more than three teams managed while actually playing. 13-1, two-grand in points for, and a luck index of +23.2, which is just the algorithm's polite way of saying "yeah we know, you're busted." Jahmyr Gibbs went for 36.70 without you lifting a finger. Disgusting.
 
-13-1. 2061.86 points for. A +25.3 luck index that should be studied by scientists. Josh Allen dropped 35.14 on the week and you're still out here dropping Sione Vaki like it's a flex move you needed. You're not just winning, you're bullying the sport of fantasy football itself.
-
-🧟 THE "ZOMBIE SHUFFLE" AWARD
-Winner: za island animals
-
-Jaxon Smith-Njigba went off for 46.60, the single highest individual score of the entire week, and you still lost 96.46 to 139.94. That's a -13.0 luck score and a historic waste of a monster game. Somewhere Smith-Njigba is wondering why he even bothered.
-
-🎰 THE "CASINO CHIP CASHOUT" AWARD
-Winner: Picken my ass
-
-Chuba Hubbard put up 44.50, the second-best individual score in the league, and you rode him to a 139.94-96.46 beatdown. You're 11-3 with a 114-40 all-play record, basically the house, and the house always wins. Just take the $50 next time, oh wait, that's someone else's bad week.
-
-💸 THE "SHOULD'VE TAKEN THE FIFTY" AWARD
-Winner: Just take the $50 💸
-
-You lost 124.46 to 143.04, an 18.58-point margin, and James Cook III's 25.20 wasn't enough to save you. At 8-6 with a +8.4 luck score, you've been getting away with murder all season, but this week the bill came due. Maybe take the fifty next time, it's in the team name for a reason.
-
-🥊 THE "PUNCHED IN THE MOUTH BY YOUR OWN QB ROOM" AWARD
-Winner: Purdy Good at Getting Off
-
-136.68 points, a performance that would've won most other matchups, and you still lost to DomOfTheMFYear by 16.46. Jonathan Taylor's 27.50 and Brock Purdy's own 19.48 weren't nearly enough. You're 5-9 with a brutal -10.4 luck score, basically the unluckiest decent team in the building.
-
-🔥 THE "DOUBLE WIDE RECEIVER MASSACRE" AWARD
+🍆 THE "BIGGEST DRAFT BONER" AWARD
 Winner: DomOfTheMFYear
+Bryce Young drops 36.50, McCaffrey adds 32.70 on top, you score 161.60, the best number of the week, and you're STILL 6-8 with a -15.3 luck rating, the worst in the league. You're out here winning the stat sheet and losing your soul.
 
-Jameson Williams torched for 34.50 and Chris Olave added 30.10, a receiver combo that single-handedly carried you to 153.14, the highest score in the league this week. Still just 6-8 on the year though, and a -13.0 luck score says the fantasy gods have been personally blocking your calls. Peak this week, irrelevant overall.
+🗑️ THE "CONGRATS ON NOTHING" AWARD
+Winner: Picken my ass
+136.14 on a bye week while sitting at 11-3 with 2041.90 points for. You could skip the rest of the season and probably still make the podium. Meanwhile you dropped a kicker and a tight end this week like either decision required an ounce of thought.
 
-🌊 THE "PARKS AND WRECKS" AWARD
-Winner: Throwsa parks
+💸 THE "FIFTY DOLLAR FOLD" AWARD
+Winner: Just take the $50 💸
+Ja'Marr Chase goes for 28.60 and James Cook adds 17.50 and it still wasn't close, 97.50 points and a 35.28-point L to MarlBurrow Man. You're 8-6 with the third-best luck index in the league at +10.5, so the universe is carrying you and you're still fumbling the bag.
 
-123.00 points, a 21.32-point win over Puka and rally, and a sneaky +11.0 luck score riding shotgun at 10-4. Drake London's 28.60 did the heavy lifting while Bijan Robinson quietly chipped in a pedestrian 12.90. Solid week, forgettable ceiling.
+🩸 THE "DEATH BY A THOUSAND BENGALS" AWARD
+Winner: Ne-Tuten-yahu
+82.76 points, a 75.38-point beatdown courtesy of Balls, and your three best starters were a trio of running backs who combined for 51.70 and still weren't enough. You also added Sean Tucker this week specifically so he could drop 21.30 and still lose by 75. Bold strategy.
 
-🪦 THE "ROCK BOTTOM HAS A BASEMENT" AWARD
+🏆 THE "NARROWEST ESCAPE" AWARD
+Winner: Purdy Good at Getting Off
+Tetairoa McMillan drags you to a 124.18-115.84 win over za island animals, an 8.34-point margin that was basically decided by one man's 39.60-point monster game. Everyone else on your roster showed up to watch. You're still 5-9, so enjoy the one bright spot.
+
+🦴 THE "GOOD STATS, BAD TEAM" AWARD
+Winner: za island animals
+Bo Nix drops 27.04, your defense somehow puts up 19.00 points, Justin Jefferson chips in 15.40, and you still lose by 8.34. 5-9 on the year with a -12.2 luck score. The box score lies to you every single week.
+
+🧟 THE "ZOMBIE FRANCHISE" AWARD
+Winner: Tee Time
+74.84 points on a bye week. Your three best players were Tee Higgins, Sam Darnold, and a kicker. A KICKER, at 13.60, was your third-best source of offense. 5-9 with a +0.6 luck rating means the fantasy gods looked at this roster and simply shrugged.
+
+🎯 THE "ALMOST THERE, STILL LAST" AWARD
 Winner: Puka and rally
+Caleb Williams torches the week for 38.04, the second-highest individual score of anyone, and you still finished with a bye-week 118.94 while sitting dead last at 4-10 with a -10.2 luck index. Ashton Jeanty's 20.50 wasn't enough either. The QB can't do it alone, champ.
 
-101.68 points, a loss, and a -9.7 luck score to put a bow on your 4-10 record. Caleb Williams led you with a soft 16.88 and nobody else even cracked 14. You're not just losing, you're losing quietly, which is somehow worse.
+🔥 THE "SOMEONE GOT COOKED" AWARD
+Winner: Throwsa parks
+Blake Corum and Tony Pollard combine for 51.20 points and you STILL drop a 47.82-point stinker to DomOfTheMFYear, 113.78 to 161.60. You're 10-4 with a strong +13.2 luck score, so apparently the schedule's been doing your job for you all season — this week it clocked out.
+
+⚖️ THE "CLEAN KILL" AWARD
+Winner: Balls
+75.38-point demolition of Ne-Tuten-yahu, the single most lopsided result of the week, powered by Kenneth Walker's 30.30. Funny part is you're still 5-9 on the season with a -4.3 luck rating, so this was less a statement win and more a hostage situation that went your way for once.
 
 ## Matchup Recap
 
-- **Jahmyr-oquai** 143.04 def. **Just take the $50 💸** 124.46 (margin: 18.58)
-- **Tee Time** 152.36 def. **Balls** 76.64 (margin: 75.72)
-- **Picken my ass** 139.94 def. **za island animals** 96.46 (margin: 43.48)
-- **DomOfTheMFYear** 153.14 def. **Purdy Good at Getting Off** 136.68 (margin: 16.46)
-- **Ne-Tuten-yahu** 117.22 def. **MarlBurrow Man** 105.38 (margin: 11.84)
-- **Throwsa parks** 123.00 def. **Puka and rally** 101.68 (margin: 21.32)
+- **Jahmyr-oquai** had a bye — 168.04 pts
+- **Tee Time** had a bye — 74.84 pts
+- **Picken my ass** had a bye — 136.14 pts
+- **Balls** 158.14 def. **Ne-Tuten-yahu** 82.76 (margin: 75.38)
+- **Purdy Good at Getting Off** 124.18 def. **za island animals** 115.84 (margin: 8.34)
+- **MarlBurrow Man** 132.78 def. **Just take the $50 💸** 97.50 (margin: 35.28)
+- **DomOfTheMFYear** 161.60 def. **Throwsa parks** 113.78 (margin: 47.82)
+- **Puka and rally** had a bye — 118.94 pts
 
 ## Big Game of the Week
 
-_Both teams top 7 in the league; picked for being the closest projected matchups, highest combined projection as the tiebreaker._
-
-- **Picken my ass** (proj 107.7) vs **MarlBurrow Man** (proj 100.8) — combined 208.5, projected margin 7.0
-- **Throwsa parks** (proj 125.1) vs **Ne-Tuten-yahu** (proj 108.3) — combined 233.4, projected margin 16.8
+_Not enough projection data available yet to pick marquee matchups (needs real per-player point projections, which typically aren't published until closer to the regular season)._
 
 ## Closest Games
 
-1. **Ne-Tuten-yahu** 117.22 - 105.38 **MarlBurrow Man** (margin: 11.84)
-2. **DomOfTheMFYear** 153.14 - 136.68 **Purdy Good at Getting Off** (margin: 16.46)
-3. **Jahmyr-oquai** 143.04 - 124.46 **Just take the $50 💸** (margin: 18.58)
+1. **Purdy Good at Getting Off** 124.18 - 115.84 **za island animals** (margin: 8.34)
+2. **MarlBurrow Man** 132.78 - 97.50 **Just take the $50 💸** (margin: 35.28)
+3. **DomOfTheMFYear** 161.60 - 113.78 **Throwsa parks** (margin: 47.82)
 
 ## Top Scorers
 
-1. **Jaxon Smith-Njigba (WR - SEA)** — 46.60 pts (za island animals)
-2. **Chuba Hubbard (RB - CAR)** — 44.50 pts (Picken my ass)
-3. **Josh Allen (QB - BUF)** — 35.14 pts (Jahmyr-oquai)
-4. **Jameson Williams (WR - DET)** — 34.50 pts (DomOfTheMFYear)
-5. **Chris Olave (WR - NO)** — 30.10 pts (DomOfTheMFYear)
+1. **Tetairoa McMillan (WR - CAR)** — 39.60 pts (Purdy Good at Getting Off)
+2. **Caleb Williams (QB - CHI)** — 38.04 pts (Puka and rally)
+3. **Jahmyr Gibbs (RB - DET)** — 36.70 pts (Jahmyr-oquai)
+4. **Bryce Young (QB - CAR)** — 36.50 pts (DomOfTheMFYear)
+5. **Christian McCaffrey (RB - SF)** — 32.70 pts (DomOfTheMFYear)
 
 ## Standings
 
@@ -122,35 +103,35 @@ _Both teams top 7 in the league; picked for being the closest projected matchups
 
 _Blends record, season points, and the last 3 weeks of scoring — not just win-loss._
 
-1. **Picken my ass** (11-3) — recent avg 149.3 pts
-2. **Throwsa parks** (10-4) — recent avg 138.1 pts
-3. **Jahmyr-oquai** (13-1) — recent avg 130.6 pts
-4. **DomOfTheMFYear** (6-8) — recent avg 136.0 pts
-5. **MarlBurrow Man** (6-8) — recent avg 107.1 pts
-6. **Just take the $50 💸** (8-6) — recent avg 116.7 pts
-7. **Purdy Good at Getting Off** (5-9) — recent avg 133.4 pts
-8. **za island animals** (5-9) — recent avg 130.0 pts
-9. **Tee Time** (5-9) — recent avg 135.3 pts
-10. **Ne-Tuten-yahu** (6-8) — recent avg 103.3 pts
-11. **Puka and rally** (4-10) — recent avg 121.7 pts
-12. **Balls** (5-9) — recent avg 88.2 pts
+1. **Jahmyr-oquai** (13-1) — recent avg 137.7 pts
+2. **Picken my ass** (11-3) — recent avg 135.1 pts
+3. **Throwsa parks** (10-4) — recent avg 119.1 pts
+4. **DomOfTheMFYear** (6-8) — recent avg 141.1 pts
+5. **MarlBurrow Man** (6-8) — recent avg 113.1 pts
+6. **Purdy Good at Getting Off** (5-9) — recent avg 132.6 pts
+7. **Just take the $50 💸** (8-6) — recent avg 105.6 pts
+8. **Tee Time** (5-9) — recent avg 121.3 pts
+9. **za island animals** (5-9) — recent avg 108.3 pts
+10. **Ne-Tuten-yahu** (6-8) — recent avg 102.6 pts
+11. **Puka and rally** (4-10) — recent avg 114.0 pts
+12. **Balls** (5-9) — recent avg 101.8 pts
 
 ## Luck Index
 
 _All-play record: how each team's actual record compares to if they'd played every other team, every week. Positive = luckier than their schedule; negative = unlucky._
 
-1. **Jahmyr-oquai** — record 13-1, all-play 104-50 (+25.3)
-2. **Throwsa parks** — record 10-4, all-play 93-61 (+11.0)
-3. **Just take the $50 💸** — record 8-6, all-play 75-79 (+8.4)
-4. **Picken my ass** — record 11-3, all-play 114-40 (+4.5)
-5. **Ne-Tuten-yahu** — record 6-8, all-play 61-93 (+3.2)
-6. **Balls** — record 5-9, all-play 57-97 (-1.3)
-7. **Tee Time** — record 5-9, all-play 58-96 (-1.9)
-8. **MarlBurrow Man** — record 6-8, all-play 71-83 (-3.2)
-9. **Puka and rally** — record 4-10, all-play 59-95 (-9.7)
-10. **Purdy Good at Getting Off** — record 5-9, all-play 71-83 (-10.4)
-11. **DomOfTheMFYear** — record 6-8, all-play 86-68 (-13.0)
-12. **za island animals** — record 5-9, all-play 75-79 (-13.0)
+1. **Jahmyr-oquai** — record 13-1, all-play 115-50 (+23.2)
+2. **Throwsa parks** — record 10-4, all-play 96-69 (+13.2)
+3. **Just take the $50 💸** — record 8-6, all-play 77-88 (+10.5)
+4. **Ne-Tuten-yahu** — record 6-8, all-play 62-103 (+5.3)
+5. **Picken my ass** — record 11-3, all-play 122-43 (+4.6)
+6. **Tee Time** — record 5-9, all-play 58-107 (+0.6)
+7. **Balls** — record 5-9, all-play 66-99 (-4.3)
+8. **MarlBurrow Man** — record 6-8, all-play 78-87 (-4.4)
+9. **Puka and rally** — record 4-10, all-play 64-101 (-10.2)
+10. **Purdy Good at Getting Off** — record 5-9, all-play 77-88 (-11.0)
+11. **za island animals** — record 5-9, all-play 79-86 (-12.2)
+12. **DomOfTheMFYear** — record 6-8, all-play 96-69 (-15.3)
 
 ## Trades — Last 21 Days (top 5)
 
@@ -170,6 +151,29 @@ _Ranks managers by total estimated trade value won across every trade since the 
 **Tuesday, December 15:**
 - **Jahmyr-oquai** (Free Agent Move): added —; dropped Sione Vaki (RB - DET)
 
+**Wednesday, December 16:**
+- **Ne-Tuten-yahu** (Waiver Claim): added Sean Tucker (RB - TB); dropped Jadarian Price (RB - SEA)
+- **Picken my ass** (Waiver Claim): added Antonio Williams (WR - WAS); dropped Cairo Santos (K - CHI)
+- **Picken my ass** (Waiver Claim): added Cade Otton (TE - TB); dropped Michael Mayer (TE - LV)
+- **Jahmyr-oquai** (Waiver Claim): added Tyler Warren (TE - IND); dropped Marvin Harrison Jr. (WR - HOU)
+- **Picken my ass** (Waiver Claim): added Houston Texans (DEF - HOU); dropped Chicago Bears (DEF - CHI)
+- **DomOfTheMFYear** (Waiver Claim): added Raheim Sanders (RB - CLE); dropped Chris Rodriguez Jr. (RB - JAX)
+- **Just take the $50 💸** (Free Agent Move): added Green Bay Packers (DEF - GB); dropped Cleveland Browns (DEF - CLE)
+- **Just take the $50 💸** (Free Agent Move): added Ted Hurst III (WR - TB); dropped Devaughn Vele (WR - NO)
+- **Jahmyr-oquai** (Free Agent Move): added Harrison Wallace III (WR - ARI); dropped Jaylen Wright (RB - MIA)
+
+**Thursday, December 17:**
+- **Throwsa parks** (Free Agent Move): added Baker Mayfield (QB - TB); dropped Devin Singletary (RB - NYG)
+- **Throwsa parks** (Free Agent Move): added Jason Sanders (K - NYJ); dropped Drew Stevens (K - WAS)
+- **Throwsa parks** (Free Agent Move): added Kansas City Chiefs (DEF - KC); dropped Jacksonville Jaguars (DEF - JAX)
+
+**Friday, December 18:**
+- **Jahmyr-oquai** (Free Agent Move): added Anthony Richardson Sr. (QB - IND); dropped —
+
+**Sunday, December 20:**
+- **Ne-Tuten-yahu** (Free Agent Move): added Trey Smack (K - GB); dropped Chris Boswell (K - PIT)
+- **Jahmyr-oquai** (Free Agent Move): added Kaytron Allen (RB - MIA); dropped Harrison Wallace III (WR - ARI)
+
 
 ## Top 5 Highest-Value Waiver Pickups
 
@@ -178,7 +182,7 @@ _Ranked by current player value (Sleeper's own rankings), not FAAB spent -- trac
 1. Josh Jacobs (RB - GB) — added by Ne-Tuten-yahu — ~5880 value
 2. David Montgomery (RB - HOU) — added by Balls — ~5748 value
 3. Bo Nix (QB - DEN) — added by za island animals — ~5730 value
-4. Tyler Warren (TE - IND) — added by Purdy Good at Getting Off — ~5706 value
+4. Tyler Warren (TE - IND) — added by Jahmyr-oquai — ~5706 value
 5. Courtland Sutton (WR - DEN) — added by Just take the $50 💸 — ~5568 value
 
 ## Draft Value Tracker
