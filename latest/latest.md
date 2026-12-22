@@ -30,43 +30,43 @@ I am doing this at halftime incase I forgot to do it post game. So if any of the
 
 🥇 THE "KICKING A CORPSE" AWARD
 Winner: Roger Goodell
-Roger Goodell dropped 141.88 on 12 DAY WAR VET and won by 50.50, which is less "fantasy matchup" and more "hate crime." Malik Nabers, Brock Bowers and Chris Olave all went off while 12 DAY WAR VET's season quietly died in the corner. Nothing personal, just a 50-point obituary.
+Roger dropped 141.88 on 12 DAY WAR VET's 91.38 and turned a football game into a mugging. A 50.50-point margin isn't a win, it's a restraining order violation. Meanwhile Goodell sits at -11.6 luck, somehow the unluckiest 10-4 team alive, which means the rest of the league should be terrified of what happens when the universe evens out.
 
-💀 THE "BROUGHT A KNIFE TO A GUNFIGHT" AWARD
+💀 THE "DEAD ON ARRIVAL" AWARD
 Winner: 12 DAY WAR VET
-91.38 points. That's the final score, not the halftime score. Kirk Cousins led the team with 20.78 and that was somehow the highlight of the night, which tells you everything about the other eight starters.
+91.38 points is the kind of number you post when you forget your league has a waiver deadline. Kirk Cousins led the team with 20.78, which is a sentence that should scare everyone in this league into therapy. You're 9-5 and still somehow got run over by 50 points.
 
-😤 THE "DIED WITH YOUR CLEATS ON" AWARD
-Winner: Tpotts42
-Tetairoa McMillan put up a ridiculous 34.10, the single best individual performance of the entire week, and Tpotts42 still found a way to lose by 10.56. That's not a loss, that's a magic trick. Somebody go check Talking Tua Teenager's pockets.
-
-🎯 THE "NAIL-BITER NOBODY ASKED FOR" AWARD
+🎯 THE "CLOSE BUT NO CIGAR, BUT ALSO HERE'S A CIGAR" AWARD
 Winner: Talking Tua Teenager
-159.10 to 148.54 doesn't sound close until you remember the other guy had a 34-point receiver doing work against you. Bryce Young threw for 30.50 and Christian McCaffrey added 28.20, and it was still barely enough. Buy a lottery ticket this week, not next.
+159.10 to 148.54 over Tpotts42 is the kind of nail-biter that gives people ulcers. Bryce Young dropped 30.50 and Christian McCaffrey added 28.20, meaning two guys basically carried this entire roster to victory while everyone else just watched. Still the highest score of the week, so congrats on winning ugly and pretty at the same time.
 
-🧮 THE "MATH IS MATH" AWARD
+😤 THE "MAGNIFICENT LOSER" AWARD
+Winner: Tpotts42
+148.54 points and you still lose. Tetairoa McMillan torched the league for 34.10, the single highest individual score of the entire week, and it still wasn't enough. That's not a loss, that's a hate crime against effort.
+
+🧮 THE "MATH DOESN'T CARE ABOUT YOUR FEELINGS" AWARD
 Winner: A FOOTBALL TEAM
-13-1 with a luck index of +24.7 is not a fantasy season, it's a crime scene. The all-play record says you should be a very good team; your actual record says you're basically unbeatable by paperwork alone. DJ Moore's 29.30 this week was just the universe piling on.
+13-1 with a +24.7 luck rating means you've basically been winning a coin flip for three months straight. DJ Moore dropped 29.30 to bail you out over KC, because God forbid you actually have to sweat a 12.44-point margin on your own merits.
 
-🪦 THE "UNLUCKIEST SOB IN THE BUILDING" AWARD
-Winner: Roger Goodell
-10-4, 2089.92 points for, and still sitting at a brutal -11.6 luck index, the worst in the league. You're scoring like a juggernaut and the schedule keeps handing you Ls anyway. At some point this stops being bad luck and starts being a personal vendetta from the algorithm.
-
-🤖 THE "ROBOTIC CONSISTENCY" AWARD
+🔥 THE "SCOREBOARD BULLY" AWARD
 Winner: Balls
-153.40 points, an 11-3 record, and a -3.0 luck index, which means Balls is just quietly good without the universe's help. Jahmyr Gibbs's 30.20 and Jordan Love's 27.30 did the heavy lifting while everyone else argued about who got robbed. Boring. Relentless. Effective.
+153.40 points, an 11-3 record, and a -3.0 luck score, meaning you're not lucky, you're just better than everyone and the universe is pissed about it. Jahmyr Gibbs went off for 30.20 and Jordan Love chipped in 27.30, which is just unfair stacking at this point. Simply Touchdowns never had a chance at 115.98.
 
-🔁 THE "MUSICAL CHAIRS" AWARD
-Winner: KC
-KC added Washington Commanders DEF, dropped Xavier Restrepo, then immediately turned around and added Xavier Restrepo back while dropping MarShawn Lloyd. That's not roster management, that's a man standing in his kitchen at 2am opening the fridge for the fourth time hoping something different appears.
-
-📉 THE "SO CLOSE, YET SO KC" AWARD
-Winner: KC
-125.76 points and a 12.44-point loss, with Luther Burden III and DeVonta Smith both putting up solid lines that still weren't enough. 9-5 on the season but stuck below .500 in the luck index too. Nothing about this team's week was a disaster, it just wasn't quite good enough, which might be the saddest kind of loss there is.
-
-🏚️ THE "RESPECTABLE DISASTER" AWARD
+📉 THE "GREAT PLAYER, SHIT TEAM ENERGY" AWARD
 Winner: Simply Touchdowns
-Ja'Marr Chase went for 27.10 and Simply Touchdowns still got run over by 37.42 points. 10-4 on the year but this week you got Balls'd, and not in the fun way. At least the luck index still likes you, +5.3, which is more than you deserved after that showing.
+Ja'Marr Chase put up 27.10 and it still wasn't enough to keep you from getting smoked by 37.42 points. You're 10-4 overall somehow, so this loss was basically a vacation day you didn't ask for.
+
+🤡 THE "WATCHING PAINT DRY" AWARD
+Winner: KC
+125.76 points, a 12.44-point loss, and a waiver week spent adding Washington Commanders DEF, dropping Xavier Restrepo, then re-adding Xavier Restrepo two moves later like a confused raccoon in a dumpster. Make up your mind. Luther Burden III led you with 21.20, which is not the hero stat line you were hoping for.
+
+🍀 THE "DON'T LOOK AT THE FINE PRINT" AWARD
+Winner: KC
++1.2 luck and a 9-5 record means you're basically treading water while the algorithm quietly judges you. You're one bad week away from finding out your record was a group hallucination.
+
+🩸 THE "UNLUCKIEST SOB IN THE BUILDING" AWARD
+Winner: Roger Goodell
+10-4 record, 2089.92 points for, and still a -11.6 luck score, the worst in the entire league. You're out here dominating the scoreboard and the universe still treats you like a 4-10 team. Brutal.
 
 ## Matchup Recap
 
