@@ -27,41 +27,50 @@ Jose could repeat. I could give myself a chance to repeat.
 
 ## 🏆 Week 16 Awards
 
-🖕 THE "ZERO FUCKS, ZERO POINTS" AWARD
+💀 THE "DO YOU EVEN HAVE A PULSE" AWARD
 Winner: KC
-You scored a flat, bone-dry 0.00 this week and still got run over by Tpotts42's 131.02. That's not a loss, that's a hate crime against your own lineup. You had a bye week's worth of effort and a playoff-week consequence.
 
-🩸 THE "DEATH BY A THOUSAND PAPER CUTS" AWARD
-Winner: Talking Tua Teenager
-You needed every single one of Jaxon Smith-Njigba's 27.20 points just to squeak past A FOOTBALL TEAM by 2.72. That's the margin of a guy who fumbled the game-ball handoff into the end zone and still gets credit for the touchdown.
+Zero. Not "oh I had a rough week," not "my QB got hurt," actual zero point zero zero. You had a bye week energy in an active matchup and Tpotts42 dropped 131 points on your corpse. You also added Max Klare off waivers this week, presumably to field a team that can beat a Wi-Fi outage next time.
 
-🤡 THE "SO CLOSE, SO FUCKING WHAT" AWARD
+🩸 THE "DEATH BY A THOUSAND CUTS" AWARD
 Winner: A FOOTBALL TEAM
-13-1 on the season, best record in the league, and you still found a way to drop a nailbiter by 2.72 points. D'Andre Swift dropped 22 points for you and it still wasn't enough. Luck index of +25.1 says the football gods have been blowing smoke up your ass all year — this week they finally took a smoke break.
 
-💀 THE "UNLUCKIEST MOTHERFUCKER ALIVE" AWARD
+2.72 points. That's the margin you lost by to Talking Tua Teenager after sitting at 13-1 all season like you owned the place. D'Andre Swift gave you 22, C.J. Stroud chipped in 14.06, and it still wasn't enough to cover a rounding error. Welcome to your first real gut-punch of the year.
+
+🎯 THE "CLOSEST THING TO A COIN FLIP" AWARD
+Winner: Talking Tua Teenager
+
+You won by less than three points thanks to Jaxon Smith-Njigba going off for 27.2, the single best individual performance of the week. Good thing he carried you, because Bryce Young throwing for 13.28 points was not winning that game on its own.
+
+🍀 THE "HORSESHOE SURGICALLY REMOVED FROM ASS" AWARD
 Winner: Roger Goodell
-175-33 all-play record but a luck index of -12.7, the worst in the league. You're out here scoring 154.64 points — more than three other winning teams combined effort this week — and the universe still treats you like a bad beat waiting to happen. Keep winning in spite of the math, you glorious idiot.
 
-🧻 THE "GARRETT WILSON COULDN'T SAVE YOU" AWARD
+Luck index of -12.7, worst in the entire league, and you still sit at 10-4 with 2089.92 points for, second-most in the league. Ashton Jeanty went for 25.70 and Joe Burrow added 21.48, and apparently none of that matters to the luck gods. Imagine being this good and this snakebit at the same time.
+
+🎰 THE "RIGGED CASINO" AWARD
+Winner: A FOOTBALL TEAM
+
+Luck +25.1. Twenty-five. That's not luck, that's a crime scene. Your all-play record is 141-67 and your actual record is 13-1, which means the fantasy gods have been personally tucking you into bed every Sunday night.
+
+🏆 THE "SCOREBOARD BULLY" AWARD
 Winner: Balls
-25.60 from Garrett Wilson, 24.40 from Jahmyr Gibbs, 22.60 from Isaiah Likely — a stacked top three that put up 146.70 points — and you STILL lost. To put up the third-highest score of the week and go home empty-handed is some real "doing everything right and still getting dumped" energy.
 
-🎖️ THE "AUDRIC ESTIME CARRIED YOUR ASS" AWARD
-Winner: 12 DAY WAR VET
-Audric Estime went off for 23.70 and Dak Prescott chipped in 21.88, and together they dragged you to a 98.88-87.12 win over Simply Touchdowns. Also, you dropped Rachaad White this week for Will Howard — bold move benching a running back for a backup QB during a playoff push, champ.
+171-37 all-play record and you still somehow found a way to lose this week, 146.70 to 154.64. Garrett Wilson put up 25.60 and Jahmyr Gibbs added 24.40, and it still wasn't enough. You're too good for your own luck index, apparently.
 
-🥀 THE "CHASE AND ST. BROWN DESERVE BETTER" AWARD
+🧻 THE "CLOSE BUT STILL GARBAGE" AWARD
 Winner: Simply Touchdowns
-Amon-Ra St. Brown and Ja'Marr Chase combined for 29.4 points and Jayden Daniels added 13.42, and you still lost by 11.76. That's three legit studs putting in real work while the rest of your roster just watched from the parking lot.
 
-🏆 THE "BLOWOUT THAT WASN'T EVEN CLOSE TO A BLOWOUT" AWARD
+87.12 points, a loss to 12 DAY WAR VET, and Amon-Ra St. Brown's 15.40 was your best output. Ja'Marr Chase and Jayden Daniels combined for 27.42 and that's still not enough points for a competent fantasy roster in December.
+
+🪖 THE "WON UGLY AND DOESN'T CARE" AWARD
+Winner: 12 DAY WAR VET
+
+98.88 points, an 11.76-point win, and Audric Estime quietly going for 23.70 while everybody was watching the other three games. You also dropped Rachaad White for Will Howard this week, which is the fantasy equivalent of trading a Honda Civic for a Razor scooter and calling it an upgrade.
+
+💰 THE "RENT'S DUE AND YOU PAID IT" AWARD
 Winner: Tpotts42
-131.02 to 0.00. Not a win, an execution. Tetairoa McMillan, your Carolina Panthers defense, and Chuba Hubbard all showed up to a fight nobody else RSVP'd to. Somewhere KC is still trying to figure out what happened.
 
-🪦 THE "PLAYOFF PUSH PANIC MOVE" AWARD
-Winner: KC
-Dropping your Washington Commanders defense for Max Klare the same week you score a zero is the fantasy equivalent of rearranging deck chairs on the Titanic. 9-5 and still bleeding out, your luck index sits at a deceptive +5.2 — enjoy that while it lasts.
+131.02 points against a goose egg. Tetairoa McMillan, Chuba Hubbard, and the Carolina Panthers defense all showed up and combined for over 57 points against an opponent who simply did not. Congratulations on the easiest 131 you'll ever put up.
 
 ## Matchup Recap
 
