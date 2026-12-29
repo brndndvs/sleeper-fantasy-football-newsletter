@@ -9,49 +9,49 @@ Last year’s toilet bowl is this year’s championship matchup. May thy knife c
 
 ## 🏆 Week 16 Awards
 
-🥇 THE "RUNAWAY FREIGHT TRAIN" AWARD
+🥇 THE "GETTING PAID TO WIN THE LEAGUE ALREADY" AWARD
 Winner: Jahmyr-oquai
-139.34 points, a 46.36-point beatdown of MarlBurrow Man, a 13-1 record, and a league-best +21.3 luck index. At this point you're not playing fantasy football, you're just lapping the field while everyone else pretends it's still a race. Pat Bryant dropped 28.10 and Josh Allen chipped in 26.14 like it was a Tuesday errand. Somebody check if this league has a mercy rule.
+At 13-1 with 2061.86 points for and a luck index of +21.3, you're not just winning, you're winning while the universe personally lubes the path in front of you. You dropped a decent QB in Anthony Richardson for Harrison Wallace III and still dropped 139 points like it was nothing. Everyone else is playing for second place and you know it.
 
-💀 THE "SEND FLOWERS" AWARD
-Winner: DomOfTheMFYear
-87.60 points and a 45.28-point ass-kicking at the hands of Picken my ass. Your top scorer was Chris Olave with a measly 15.40, which is the kind of stat line that gets you benched in a beer league, let alone whatever this is. You also somehow own a -12.3 luck score despite a winning-ish all-play record, so congrats on being bad at the right times.
-
-🩸 THE "DEATH BY A THOUSAND PAPER CUTS" AWARD
-Winner: Tee Time
-111.32 to 108.24 over Ne-Tuten-yahu, a 3.08-point margin that's basically a coin flip with extra steps. Audric Estime's 22.20 was the difference between "nice win" and "crying in the group chat." Your season's at 5-9 so enjoy this one, it might be the last fun thing that happens to you in 2025.
-
-🎲 THE "VEGAS WOULD'VE HATED YOU" AWARD
-Winner: Just take the $50 💸
-Positive luck index of +11.7 despite finishing the week at 94.94 and losing to Throwsa parks by 9.24. Evan McPherson, a kicker, was literally your leading scorer at 14.10 points. When your best player kicks field goals for a living, it's time to reassess some life choices.
-
-🧊 THE "ICE COLD COLLAPSE" AWARD
-Winner: Purdy Good at Getting Off
-Samaje Perine went full Beast Mode with 36.10 points, the single best individual performance of the week, and you STILL managed a -13.7 luck index for the season, the worst in the league. You're 5-9 with 1671.84 points for, proof that scoring points means nothing when your luck is this cursed.
-
-🤡 THE "PARTICIPATION TROPHY FOR SHOWING UP" AWARD
-Winner: Puka and rally
-134.36 points, your second-best output type performance of the week, good enough to beat za island animals by 47.24. Too bad you're still 4-10 because every other week this season you apparently forgot how to play offense. Ashton Jeanty's 28.70 deserved a better supporting cast and a better record to show for it.
-
-🫠 THE "DEAD ON ARRIVAL" AWARD
-Winner: za island animals
-Jaxon Smith-Njigba torched the league for 28.70 points and your team still lost by 47.24. That's not a loss, that's a hostage situation. A -9.2 luck index and 5-9 record confirms this team's whole 2025 vibe: showing flashes of life right before getting buried.
-
-🔫 THE "SOMEHOW STILL ALIVE" AWARD
-Winner: Throwsa parks
-10-4, a +14.6 luck index, and a 9.24-point win over Just take the $50 💸 powered by Garrett Wilson's 28.10. You're not winning on talent, you're winning on vibes and variance, and at this point nobody cares how the sausage gets made.
-
-🪦 THE "QUIETLY ROTTING" AWARD
+💀 THE "GOT ERASED" AWARD
 Winner: MarlBurrow Man
-92.98 points and a 46.36-point loss to Jahmyr-oquai, the single worst margin of the week. Joe Burrow's 21.48 was your best outing and it still wasn't enough to avoid getting mathematically disrespected. 6-8 on the year, and the Seahawks D's 10 points were somehow one of your more useful assets.
+92.98 points and a 46.36-point beatdown is the kind of loss you don't recover from emotionally, let alone statistically. Joe Burrow and D'Andre Swift showed up fine, your Seahawks D chipped in a tidy 10, and it still wasn't within shouting distance. Sit with that one.
 
-🧮 THE "SCOREBOARD SAYS WINNER, SPREADSHEET SAYS IMPOSTER" AWARD
+🩸 THE "DEATH BY A THOUSAND POINTS" AWARD
+Winner: za island animals
+87.12 points, a 47.24-point loss, and Jaxon Smith-Njigba going off for 28.70 in a losing effort is just sad architecture. You also sit at -9.2 luck on the season, so apparently the football gods have a restraining order against you specifically.
+
+🎯 THE "CLOSER THAN YOUR THERAPIST'S PATIENCE" AWARD
+Winner: Tee Time
+3.08 points. That's the entire margin between a W and crying into a bag of Doritos. Audric Estime's 22.20 and a Bengals D doing actual work got you there, barely, over Ne-Tuten-yahu, who should probably buy a lottery ticket with how close they keep getting.
+
+🧊 THE "ICE IN THEIR VEINS" AWARD
+Winner: Throwsa parks
+9.24 points was the final gap over Just take the $50, and Garrett Wilson's 28.10 did the heavy lifting while your Chiefs defense quietly dropped 16. At 10-4 with +14.6 luck on the year, you're apparently just built different, or built lucky. Could be either.
+
+🃏 THE "BEST PLAYER ON A SINKING SHIP" AWARD
+Winner: Purdy Good at Getting Off
+Samaje Perine put up a cartoonish 36.10 points, the single best individual performance of the entire week, and your team still sits at 5-9 with -13.7 luck, the worst in the league. Congrats on winning this week, 134.54 points, but the season's been flipping you off since September.
+
+🎰 THE "HOUSE ALWAYS WINS" AWARD
+Winner: Puka and rally
+Ashton Jeanty's 28.70 and Caleb Douglas's 28.00 combined to drag you to a 134.36 point explosion and a win, but you're still 4-10 with the second-worst luck index in the league at -12.9. This win was a mirage in a desert of suffering, enjoy the oasis for one week.
+
+🗑️ THE "STAY DOWN" AWARD
+Winner: DomOfTheMFYear
+87.60 points and a 45.28-point loss to Picken my ass is bad enough, but dropping Jalen Coker for the Chargers defense that put up 12 points tells the real story here. You're 6-8 with -12.3 luck, which means even when the dice should've favored you, they didn't.
+
+💰 THE "FIFTY DOLLAR PARTICIPATION TROPHY" AWARD
+Winner: Just take the $50 💸
+94.94 points, a 9.24-point loss, and Evan McPherson was legitimately your best player at 14.10 points. When your kicker is your MVP, you already know how the week went. At least that Saints D swap paid out 14 points of dignity.
+
+🏆 THE "SOMEHOW STILL ONLY SECOND" AWARD
 Winner: Picken my ass
-132.88 points, an 11-3 record, and a league-best offense by points for, but only a +4.7 luck score, meaning even the algorithm thinks you're not quite as dominant as the standings claim. George Pickens' 26.30 carried the week. Keep winning ugly, nobody's taking the trophy away for style points.
+132.88 points, a 45.28-point blowout win, George Pickens going for 26.30, this is a genuinely great week. But you're still staring up at Jahmyr-oquai's dumb +21.3 luck index at 11-3, so enjoy perpetually being the best team that isn't the best team.
 
-🛟 THE "THANK YOUR KICKER" AWARD
+🩹 THE "LEAGUE'S WHIPPING BOY" AWARD
 Winner: Balls
-106.00 points in a loss to Purdy Good at Getting Off, with the Carolina Panthers defense somehow outscoring your own logic by posting 20.00 points. A -4.6 luck index and 5-9 record says the universe is tired of your shit, Balls. Maybe try starting actual offensive players next year.
+106.00 points and a 28.54-point loss to Purdy Good at Getting Off, with your Panthers D somehow putting up 20 points in a losing effort. You're 5-9 with -4.6 luck, which is really just the universe's polite way of saying "yeah, you're fine, you just suck sometimes."
 
 ## Matchup Recap
 
