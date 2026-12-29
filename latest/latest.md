@@ -1,83 +1,77 @@
 ![Floridian Dynasty Football Association LLC logo](https://github.com/user-attachments/assets/d9830c50-3fc5-4241-9d2d-5e0029eb343d)
 
-# Floridian Dynasty Football Association LLC — Semifinals — Week 15 — December 22, 2026 Newsletter
+# Floridian Dynasty Football Association LLC — Finals — Week 16 — December 29, 2026 Newsletter
 _2026 Season_
 
 📘 [League Rulebook](https://drive.google.com/file/d/1fJ9xnqd2pcwTQGLVCH9p12WRJD5cdOyK/view?usp=drivesdk)
 
 ## Commissioner's Notes
 
-Updated draft order: 
+Updated draft order:
 1. Andrew
 2. Maximiliano
-3. Benedict 
-4. Luke 
+3. Benedict
+4. Luke
 5. Joseph
 6. Cole
 7. Evan (Held by Casey)
 8. Bennett (Held by Casey)
 9. Casey (Held by Maxi)
 10. Tyler P (Held by Drew)
+11. Jordan 
+12. Brenda (Held by Drew)
 
-Congratulations to Jose, Brenda, Jordan, and myself for moving to the semi finals. 
+Championship week.
+Congrats to Jose. Congrats to Me.
+Jose could repeat. I could give myself a chance to repeat.
 
-Jose is searching to be the first ever FDFAL back to back champion. 
-Will he prevail. 
+## 🏆 Week 16 Awards
 
-I am doing this at halftime incase I forgot to do it post game. So if any of the above changes, we had an electric 2nd half.
+🖕 THE "ZERO FUCKS, ZERO POINTS" AWARD
+Winner: KC
+You scored a flat, bone-dry 0.00 this week and still got run over by Tpotts42's 131.02. That's not a loss, that's a hate crime against your own lineup. You had a bye week's worth of effort and a playoff-week consequence.
 
-## 🏆 Week 15 Awards
-
-🥇 THE "KICKING A CORPSE" AWARD
-Winner: Roger Goodell
-Roger dropped 141.88 on 12 DAY WAR VET's 91.38 and turned a football game into a mugging. A 50.50-point margin isn't a win, it's a restraining order violation. Meanwhile Goodell sits at -11.6 luck, somehow the unluckiest 10-4 team alive, which means the rest of the league should be terrified of what happens when the universe evens out.
-
-💀 THE "DEAD ON ARRIVAL" AWARD
-Winner: 12 DAY WAR VET
-91.38 points is the kind of number you post when you forget your league has a waiver deadline. Kirk Cousins led the team with 20.78, which is a sentence that should scare everyone in this league into therapy. You're 9-5 and still somehow got run over by 50 points.
-
-🎯 THE "CLOSE BUT NO CIGAR, BUT ALSO HERE'S A CIGAR" AWARD
+🩸 THE "DEATH BY A THOUSAND PAPER CUTS" AWARD
 Winner: Talking Tua Teenager
-159.10 to 148.54 over Tpotts42 is the kind of nail-biter that gives people ulcers. Bryce Young dropped 30.50 and Christian McCaffrey added 28.20, meaning two guys basically carried this entire roster to victory while everyone else just watched. Still the highest score of the week, so congrats on winning ugly and pretty at the same time.
+You needed every single one of Jaxon Smith-Njigba's 27.20 points just to squeak past A FOOTBALL TEAM by 2.72. That's the margin of a guy who fumbled the game-ball handoff into the end zone and still gets credit for the touchdown.
 
-😤 THE "MAGNIFICENT LOSER" AWARD
-Winner: Tpotts42
-148.54 points and you still lose. Tetairoa McMillan torched the league for 34.10, the single highest individual score of the entire week, and it still wasn't enough. That's not a loss, that's a hate crime against effort.
-
-🧮 THE "MATH DOESN'T CARE ABOUT YOUR FEELINGS" AWARD
+🤡 THE "SO CLOSE, SO FUCKING WHAT" AWARD
 Winner: A FOOTBALL TEAM
-13-1 with a +24.7 luck rating means you've basically been winning a coin flip for three months straight. DJ Moore dropped 29.30 to bail you out over KC, because God forbid you actually have to sweat a 12.44-point margin on your own merits.
+13-1 on the season, best record in the league, and you still found a way to drop a nailbiter by 2.72 points. D'Andre Swift dropped 22 points for you and it still wasn't enough. Luck index of +25.1 says the football gods have been blowing smoke up your ass all year — this week they finally took a smoke break.
 
-🔥 THE "SCOREBOARD BULLY" AWARD
-Winner: Balls
-153.40 points, an 11-3 record, and a -3.0 luck score, meaning you're not lucky, you're just better than everyone and the universe is pissed about it. Jahmyr Gibbs went off for 30.20 and Jordan Love chipped in 27.30, which is just unfair stacking at this point. Simply Touchdowns never had a chance at 115.98.
-
-📉 THE "GREAT PLAYER, SHIT TEAM ENERGY" AWARD
-Winner: Simply Touchdowns
-Ja'Marr Chase put up 27.10 and it still wasn't enough to keep you from getting smoked by 37.42 points. You're 10-4 overall somehow, so this loss was basically a vacation day you didn't ask for.
-
-🤡 THE "WATCHING PAINT DRY" AWARD
-Winner: KC
-125.76 points, a 12.44-point loss, and a waiver week spent adding Washington Commanders DEF, dropping Xavier Restrepo, then re-adding Xavier Restrepo two moves later like a confused raccoon in a dumpster. Make up your mind. Luther Burden III led you with 21.20, which is not the hero stat line you were hoping for.
-
-🍀 THE "DON'T LOOK AT THE FINE PRINT" AWARD
-Winner: KC
-+1.2 luck and a 9-5 record means you're basically treading water while the algorithm quietly judges you. You're one bad week away from finding out your record was a group hallucination.
-
-🩸 THE "UNLUCKIEST SOB IN THE BUILDING" AWARD
+💀 THE "UNLUCKIEST MOTHERFUCKER ALIVE" AWARD
 Winner: Roger Goodell
-10-4 record, 2089.92 points for, and still a -11.6 luck score, the worst in the entire league. You're out here dominating the scoreboard and the universe still treats you like a 4-10 team. Brutal.
+175-33 all-play record but a luck index of -12.7, the worst in the league. You're out here scoring 154.64 points — more than three other winning teams combined effort this week — and the universe still treats you like a bad beat waiting to happen. Keep winning in spite of the math, you glorious idiot.
+
+🧻 THE "GARRETT WILSON COULDN'T SAVE YOU" AWARD
+Winner: Balls
+25.60 from Garrett Wilson, 24.40 from Jahmyr Gibbs, 22.60 from Isaiah Likely — a stacked top three that put up 146.70 points — and you STILL lost. To put up the third-highest score of the week and go home empty-handed is some real "doing everything right and still getting dumped" energy.
+
+🎖️ THE "AUDRIC ESTIME CARRIED YOUR ASS" AWARD
+Winner: 12 DAY WAR VET
+Audric Estime went off for 23.70 and Dak Prescott chipped in 21.88, and together they dragged you to a 98.88-87.12 win over Simply Touchdowns. Also, you dropped Rachaad White this week for Will Howard — bold move benching a running back for a backup QB during a playoff push, champ.
+
+🥀 THE "CHASE AND ST. BROWN DESERVE BETTER" AWARD
+Winner: Simply Touchdowns
+Amon-Ra St. Brown and Ja'Marr Chase combined for 29.4 points and Jayden Daniels added 13.42, and you still lost by 11.76. That's three legit studs putting in real work while the rest of your roster just watched from the parking lot.
+
+🏆 THE "BLOWOUT THAT WASN'T EVEN CLOSE TO A BLOWOUT" AWARD
+Winner: Tpotts42
+131.02 to 0.00. Not a win, an execution. Tetairoa McMillan, your Carolina Panthers defense, and Chuba Hubbard all showed up to a fight nobody else RSVP'd to. Somewhere KC is still trying to figure out what happened.
+
+🪦 THE "PLAYOFF PUSH PANIC MOVE" AWARD
+Winner: KC
+Dropping your Washington Commanders defense for Max Klare the same week you score a zero is the fantasy equivalent of rearranging deck chairs on the Titanic. 9-5 and still bleeding out, your luck index sits at a deceptive +5.2 — enjoy that while it lasts.
 
 ## Matchup Recap
 
-- **Roger Goodell** 141.88 def. **12 DAY WAR VET** 91.38 (margin: 50.50)
-- **Chud Team** 59.10 def. **Boynton Beach Blue Balls** 57.38 (margin: 1.72)
-- **A FOOTBALL TEAM** 138.20 def. **KC** 125.76 (margin: 12.44)
-- **Balls** 153.40 def. **Simply Touchdowns** 115.98 (margin: 37.42)
-- **The Aubrey Express ** had a bye — 104.68 pts
-- **CeDeez big ones** 50.44 def. **BlowPaterno** 12.30 (margin: 38.14)
-- **Talking Tua Teenager** 159.10 def. **Tpotts42** 148.54 (margin: 10.56)
-- **andrewburkhardt1** had a bye — 18.62 pts
+- **Roger Goodell** 154.64 def. **Balls** 146.70 (margin: 7.94)
+- **Boynton Beach Blue Balls** 74.58 def. **andrewburkhardt1** 36.88 (margin: 37.70)
+- **Tpotts42** 131.02 def. **KC** 0.00 (margin: 131.02)
+- **12 DAY WAR VET** 98.88 def. **Simply Touchdowns** 87.12 (margin: 11.76)
+- **Talking Tua Teenager** 104.78 def. **A FOOTBALL TEAM** 102.06 (margin: 2.72)
+- **The Aubrey Express ** 122.64 def. **BlowPaterno** 79.24 (margin: 43.40)
+- **CeDeez big ones** 61.62 def. **Chud Team** 26.10 (margin: 35.52)
 
 ## Rivals
 
@@ -95,6 +89,7 @@ Winner: Roger Goodell
 - Week 12: **Balls** 163.52 - 62.32 **CeDeez big ones**
 - Week 12: **Chud Team** 50.64 - 132.56 **Talking Tua Teenager**
 - Week 13: **Balls** 170.56 - 51.36 **CeDeez big ones**
+- Week 16: **Boynton Beach Blue Balls** 74.58 - 36.88 **andrewburkhardt1**
 
 _No rival matchup scheduled for the upcoming week._
 
@@ -104,17 +99,17 @@ _Not enough projection data available yet to pick marquee matchups (needs real p
 
 ## Closest Games
 
-1. **Chud Team** 59.10 - 57.38 **Boynton Beach Blue Balls** (margin: 1.72)
-2. **Talking Tua Teenager** 159.10 - 148.54 **Tpotts42** (margin: 10.56)
-3. **A FOOTBALL TEAM** 138.20 - 125.76 **KC** (margin: 12.44)
+1. **Talking Tua Teenager** 104.78 - 102.06 **A FOOTBALL TEAM** (margin: 2.72)
+2. **Roger Goodell** 154.64 - 146.70 **Balls** (margin: 7.94)
+3. **12 DAY WAR VET** 98.88 - 87.12 **Simply Touchdowns** (margin: 11.76)
 
 ## Top Scorers
 
-1. **Tetairoa McMillan (WR - CAR)** — 34.10 pts (Tpotts42)
-2. **Bryce Young (QB - CAR)** — 30.50 pts (Talking Tua Teenager)
-3. **Jahmyr Gibbs (RB - DET)** — 30.20 pts (Balls)
-4. **DJ Moore (WR - BUF)** — 29.30 pts (A FOOTBALL TEAM)
-5. **Christian McCaffrey (RB - SF)** — 28.20 pts (Talking Tua Teenager)
+1. **Jaxon Smith-Njigba (WR - SEA)** — 27.20 pts (Talking Tua Teenager)
+2. **Pat Bryant (WR - DEN)** — 27.10 pts (The Aubrey Express )
+3. **Caleb Douglas (WR - MIA)** — 26.00 pts (The Aubrey Express )
+4. **Ashton Jeanty (RB - LV)** — 25.70 pts (Roger Goodell)
+5. **Garrett Wilson (WR - NYJ)** — 25.60 pts (Balls)
 
 ## Standings
 
@@ -146,39 +141,39 @@ _Not enough projection data available yet to pick marquee matchups (needs real p
 
 _Blends record, season points, and the last 3 weeks of scoring — not just win-loss._
 
-1. **Balls** (11-3) — recent avg 146.7 pts
-2. **Talking Tua Teenager** (10-4) — recent avg 148.9 pts
-3. **Roger Goodell** (10-4) — recent avg 127.3 pts
-4. **Tpotts42** (10-4) — recent avg 145.6 pts
-5. **A FOOTBALL TEAM** (13-1) — recent avg 118.4 pts
-6. **Simply Touchdowns** (10-4) — recent avg 127.9 pts
-7. **KC** (9-5) — recent avg 127.3 pts
-8. **12 DAY WAR VET** (9-5) — recent avg 91.4 pts
-9. **Chud Team** (3-11) — recent avg 69.2 pts
-10. **CeDeez big ones** (4-10) — recent avg 52.9 pts
-11. **The Aubrey Express ** (2-12) — recent avg 87.7 pts
-12. **Boynton Beach Blue Balls** (3-11) — recent avg 37.9 pts
-13. **andrewburkhardt1** (1-13) — recent avg 46.6 pts
-14. **BlowPaterno** (3-11) — recent avg 21.8 pts
+1. **Roger Goodell** (10-4) — recent avg 149.4 pts
+2. **Balls** (11-3) — recent avg 138.7 pts
+3. **Tpotts42** (10-4) — recent avg 145.8 pts
+4. **Talking Tua Teenager** (10-4) — recent avg 145.0 pts
+5. **A FOOTBALL TEAM** (13-1) — recent avg 120.3 pts
+6. **Simply Touchdowns** (10-4) — recent avg 118.5 pts
+7. **12 DAY WAR VET** (9-5) — recent avg 94.2 pts
+8. **KC** (9-5) — recent avg 85.2 pts
+9. **The Aubrey Express ** (2-12) — recent avg 99.3 pts
+10. **Chud Team** (3-11) — recent avg 63.9 pts
+11. **CeDeez big ones** (4-10) — recent avg 56.3 pts
+12. **Boynton Beach Blue Balls** (3-11) — recent avg 48.9 pts
+13. **andrewburkhardt1** (1-13) — recent avg 38.8 pts
+14. **BlowPaterno** (3-11) — recent avg 32.7 pts
 
 ## Luck Index
 
 _All-play record: how each team's actual record compares to if they'd played every other team, every week. Positive = luckier than their schedule; negative = unlucky._
 
-1. **A FOOTBALL TEAM** — record 13-1, all-play 133-62 (+24.7)
-2. **BlowPaterno** — record 3-11, all-play 23-172 (+9.6)
-3. **CeDeez big ones** — record 4-10, all-play 39-156 (+8.6)
-4. **Boynton Beach Blue Balls** — record 3-11, all-play 31-164 (+5.5)
-5. **Simply Touchdowns** — record 10-4, all-play 129-66 (+5.3)
-6. **KC** — record 9-5, all-play 123-72 (+1.2)
-7. **Tpotts42** — record 10-4, all-play 144-51 (-2.4)
-8. **Balls** — record 11-3, all-play 159-36 (-3.0)
-9. **12 DAY WAR VET** — record 9-5, all-play 133-62 (-3.9)
-10. **Talking Tua Teenager** — record 10-4, all-play 148-47 (-4.5)
-11. **Chud Team** — record 3-11, all-play 53-142 (-5.8)
-12. **andrewburkhardt1** — record 1-13, all-play 36-159 (-11.3)
-13. **Roger Goodell** — record 10-4, all-play 162-33 (-11.6)
-14. **The Aubrey Express ** — record 2-12, all-play 52-143 (-12.4)
+1. **A FOOTBALL TEAM** — record 13-1, all-play 141-67 (+25.1)
+2. **CeDeez big ones** — record 4-10, all-play 42-166 (+8.4)
+3. **BlowPaterno** — record 3-11, all-play 28-180 (+8.0)
+4. **Simply Touchdowns** — record 10-4, all-play 135-73 (+6.5)
+5. **KC** — record 9-5, all-play 123-85 (+5.2)
+6. **Boynton Beach Blue Balls** — record 3-11, all-play 35-173 (+4.6)
+7. **12 DAY WAR VET** — record 9-5, all-play 140-68 (-3.0)
+8. **Tpotts42** — record 10-4, all-play 155-53 (-3.1)
+9. **Balls** — record 11-3, all-play 171-37 (-3.6)
+10. **Talking Tua Teenager** — record 10-4, all-play 157-51 (-4.1)
+11. **Chud Team** — record 3-11, all-play 54-154 (-4.5)
+12. **andrewburkhardt1** — record 1-13, all-play 38-170 (-11.1)
+13. **Roger Goodell** — record 10-4, all-play 175-33 (-12.7)
+14. **The Aubrey Express ** — record 2-12, all-play 62-146 (-15.5)
 
 ## Trades — Last 21 Days (top 5)
 
@@ -196,24 +191,19 @@ _Ranks managers by total estimated trade value won across every trade since the 
 
 ## Waiver Wire / Free Agency This Week
 
-**Wednesday, December 16:**
-- **The Aubrey Express ** (Waiver Claim ($4 FAAB)): added Malik Willis (QB - MIA); dropped Corey Kiner (RB - NE)
-- **The Aubrey Express ** (Waiver Claim): added Matt Hibner (TE - BAL); dropped Tay Martin (WR - DET)
-- **Boynton Beach Blue Balls** (Waiver Claim): added Jawhar Jordan (RB - HOU); dropped Brady Russell (RB - SEA)
-- **Boynton Beach Blue Balls** (Waiver Claim): added Jason Sanders (K - NYJ); dropped Jake Moody (K - ATL)
-- **Boynton Beach Blue Balls** (Waiver Claim ($1 FAAB)): added Tommy Tremble (TE - CAR); dropped Riley Nowakowski (RB - PIT)
-- **Boynton Beach Blue Balls** (Waiver Claim ($1 FAAB)): added Cade Otton (TE - TB); dropped Ko Kieft (TE - TB)
-- **Boynton Beach Blue Balls** (Waiver Claim ($12 FAAB)): added Sean Tucker (RB - TB); dropped Max Bredeson (RB - MIN)
-- **12 DAY WAR VET** (Waiver Claim): added Reggie Virgil (WR - ARI); dropped Will Shipley (RB - PHI)
-- **KC** (Waiver Claim ($1 FAAB)): added Washington Commanders (DEF - WAS); dropped Xavier Restrepo (WR - TEN)
-- **Boynton Beach Blue Balls** (Free Agent Move): added Deion Burks (WR - IND); dropped Tommy DeVito (QB - NE)
-- **Boynton Beach Blue Balls** (Free Agent Move): added Chris Brooks (RB - GB); dropped Tennessee Titans (DEF - TEN)
+**Wednesday, December 23:**
+- **The Aubrey Express ** (Waiver Claim): added Savion Williams (WR - GB); dropped Drew Stevens (K - WAS)
+- **12 DAY WAR VET** (Waiver Claim ($10 FAAB)): added Will Howard (QB - PIT); dropped Rachaad White (RB - WAS)
+- **KC** (Free Agent Move): added Max Klare (TE - LAR); dropped Washington Commanders (DEF - WAS)
 
-**Thursday, December 17:**
-- **Boynton Beach Blue Balls** (Waiver Claim): added Will Shipley (RB - PHI); dropped Jaden Bradley (WR - WAS)
-
-**Sunday, December 20:**
-- **KC** (Free Agent Move): added Xavier Restrepo (WR - TEN); dropped MarShawn Lloyd (RB - GB)
+**Thursday, December 24:**
+- **BlowPaterno** (Free Agent Move): added —; dropped Gage Larvadain (WR - BAL)
+- **BlowPaterno** (Free Agent Move): added —; dropped Connor Heyward (RB - LV)
+- **BlowPaterno** (Free Agent Move): added —; dropped Tahj Brooks (RB - CIN)
+- **BlowPaterno** (Free Agent Move): added —; dropped Jake Briningstool (TE - KC)
+- **BlowPaterno** (Free Agent Move): added —; dropped Greg Dortch (WR - BUF)
+- **BlowPaterno** (Free Agent Move): added —; dropped Kene Nwangwu (RB - NYJ)
+- **BlowPaterno** (Free Agent Move): added —; dropped Mason Rudolph (QB - PIT)
 
 
 ## 🔮 Dynasty Outlook
@@ -230,11 +220,11 @@ _Who's built to win beyond this season: every roster aged forward with position-
 | 6 | **CeDeez big ones** | 75 | 67 | 67 | 67 | 27.4 | 6 | 🔵 Rebuilding |
 | 7 | **12 DAY WAR VET** | 73 | 73 | 72 | 73 | 26.1 | 0 | ⚪ Middle of the pack |
 | 8 | **Talking Tua Teenager** | 73 | 71 | 69 | 70 | 26.2 | 2 | ⚪ Middle of the pack |
-| 9 | **Tpotts42** | 68 | 68 | 66 | 67 | 26.8 | 1 | ⚪ Middle of the pack |
+| 9 | **Tpotts42** | 68 | 68 | 66 | 67 | 26.9 | 1 | ⚪ Middle of the pack |
 | 10 | **andrewburkhardt1** | 68 | 59 | 58 | 59 | 25.4 | 5 | 🔵 Rebuilding |
-| 11 | **The Aubrey Express ** | 62 | 50 | 50 | 52 | 24.8 | 5 | 🔵 Rebuilding |
+| 11 | **The Aubrey Express ** | 61 | 50 | 50 | 51 | 25.0 | 5 | 🔵 Rebuilding |
 | 12 | **A FOOTBALL TEAM** | 59 | 59 | 55 | 55 | 26.9 | 1 | ⚪ Middle of the pack |
 | 13 | **Chud Team** | 58 | 45 | 46 | 49 | 25.1 | 6 | 🔵 Rebuilding |
-| 14 | **BlowPaterno** | 45 | 32 | 32 | 34 | 25.2 | 6 | 🔵 Rebuilding |
+| 14 | **BlowPaterno** | 45 | 32 | 32 | 34 | 25.4 | 6 | 🔵 Rebuilding |
 
 Go Giants
